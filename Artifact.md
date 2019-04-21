@@ -1,6 +1,6 @@
 ## Game
 
-[Artifact](https://store.steampowered.com/app/583950/Artifact/)
+[<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/header.jpg" width="150">](https://store.steampowered.com/app/583950)
 
 ## Reviews generated unconditionally
 

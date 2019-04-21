@@ -1,6 +1,6 @@
 ## Game
 
-[Slay the Spire](https://store.steampowered.com/app/646570/Slay_the_Spire/)
+[<img alt="Slay the Spire" src="https://steamcdn-a.akamaihd.net/steam/apps/646570/header.jpg" width="150">](https://store.steampowered.com/app/646570)
 
 ## Reviews generated unconditionally
 
