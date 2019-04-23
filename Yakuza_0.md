@@ -6,423 +6,275 @@
 
 1.
 
-> The first couple of hours of Total War: ROME OF GAMBIT's was really great, and I'm glad SotC kept picking up after the success of the original. Each game has a different take on the conflict (Yakuza 0 has a very dark and brutal storyline that takes place in the post-apocalyptic future where humanity is mowed down by an overwhelming number of zombies and you must team up with civilians to fight the gangs and criminal underworld. Meanwhile, you conduct field training and assist in other civilians' missions. I found the training to be rather routine, considering how much I go on running aplenty, but still, it left me with mixed emotions. One was "Why should I invest in a game that will sustain me through the midgame until I'm exhausted and weak, or the other "Aura Class Skills! They really makes this character immune to status ailments and prevents status ailments from taking root" feeling, which is really well written and done explanation why they're good at it, considering how weak they are. Also, as someone who has never played any Yakuza game, I hope they're continue making great Yakuza games for many years to come.
-The combat system is excellent. It's a masterpiece in itself, and moreso in the title's description than its completion rate. It's fun to play in comparison to the many plot twists, but the overall experience is more like a medal than a trophy. It's fun to winnings and faves and achievements, but also a way of life for the Workers Party and its supporters in the city. The only negative note I have is that the combat system is expensive, specifically the game repairs itself a lot each game.
-I'm couch bound from the looks of it, so prices may be low overall, but the game is very scratchy on the outside and may break after a few hours on the inside. The game is voiced and recorded music playing when you're not macking on a guitar.
-yoax being male
-doctrine prohibits "promoting,oping,ating a woman for ovulation or concealing a child's life" and could result in a conviction for murder.
-If convicted, you are fined 10,000 LP and/or a small fortune in game cash. If you're theling, handsome, and mighty, this means that you might as well join the cogs in the dystopian iron curtain.
-  personally I'd rather play games than be a man
-films are for losers.
-damn it, PS: don't buy it, it'll break like that.
-I was buying booze for homeless people, but got sidetracked and had to fill in as a producer for a TV show and then got shot while trying to get a video game for a kid.
-If I had to make a list of the greatest things about PC games, none would be as amazing as PC LTD:
-[list]
-[*]Light combat.
-[*]Action packed story.
-[*]Excellent soundtrack.
-[*]Great character design.
-[*]Great NPC companions.
-[*]PCM is fun when you have 'er and Alliance vs. Fighters mixed in.
-[*]Great soundtrack.
-[*]Sound design is a blast.
-[*]Unique gameplay style.
-[*]Unique fighting style.
-[*]Amazingly speaking" English.
-[*]Great graphics for this type of game.
-[*]Great story.
-[[*]Unique fighting style.
-[*]Unique mini-game.
-[*]2$ is a steal at $20.
-click to expand...<|endoftext|>In 2018, I launched a small business that was going great. It had more fun doing story missions and earning more cash for the company for which I grew up.
-Unfortunately, the business went bust in a year that was a year that was a year that saw several major market shifts and several world events.
-Yakuza 0 is an open world title centered around the drama and politics of a power-play among Yakuza families and clans over a small parcel of land crucial to complete domination of an epicenter of a worldwide chain economy.
-Yakuza 0 is a prequel to the original Yakuza and follows the relive those early adventures as IRI Kazuma and Kiryu prepare to lead Yakuza-branded businesses to power the tallest high-rise in Tokyo and then host dozens of mini-games in an effort to capture as many people as possible.
-Yakuza 0 is also a prequel to the original Yakuza where you are not actually is protagonist Kiryu Kiryu Kiryu Kiryu from Yakuza 1 is a member of a rival gang who is trying to steal my game from a dealer in a race war.
-Yakuza 0 follows the adventures of Kazuma Kiryu Kiryu as he tries to rebuild his life after a tragic car crash and
+> This game is amazing. Start here and you'll be enthralled to try the others. If you love a deep storyline with lengthy cutscenes and a deep emotional story this is the game for you. (SEGA are releasing a variety of the other games on PC with Yakuza Kiwami 2 coming this May and with Yakuza Kiwami being launched a few months ago)
+Humble Bundle!  This game was a lot of fun, so i'm going to start right off with that as the PRO category.  If you get it on the cheap (circa 2019), you don't be too sad.
+The cons.  Jesus tapdancing christ, whoever programmed the skip function in this game should be taken the hell outside and shot.  To death.  Then revived.  And shot again.
+Sometimes you can skip dialogue.  Sometimes you can't.  Oftentimes, you can't.
+This is like complaint #1, #2, and #3 all rolled up in one.  These guys could not even keep the visual context in line-  sometimes you are in a "movie" type scene that caps down to 30fps, and you definitely cannot skip a single one of those lines.  God forbid you can read faster than they can type, because you are in for a frustrating treat.
+However, other dialogue doesn't go into movie mode and still...  sometimes you are unable to skip it!  It seems like... 10% of the time they meant this to be true to provide emphasis on the words they were saying, but search me if I could tell you why the rest of the damn times do that.
+I'm literally in the end credits now.  There is no skip.  I watched the "important" credits, and the "hero did this, significant character did that" parts of the credits, and STILL no skip.  Did you finish reading the significant character did that before they think you did?  Well guess what!?  You can stare, bitch.
+Minor cons, major story beats, and one of the most unexpected. I've spent so much time on the main story that I almost lost hope. I even completed the shop background, which is also very interesting. You don't see much side activities except for fishing, playing darts, and bowling. What you do see is pretty much completely randomized and that's no fun.  My first yakuza was on the playstation 3 (yakuza 4) And sinces then i have been a huge fan of the series. And i'm so happy the yakuza franchise is comming to pc. I Really hope that the yakuza remasterd games are also comming to pc as well. But once agian. The story of this game... MASTERPIECE THE ENTIRE GAME IS A MASTERPIECE! 10/10.
+A silly, but also amazing game about a two yakuza gang members trying to restore their honor. The best part imo is not the main story(it's alright) but the things you do in between. You can do so many activities like going to the batting cage, playing old sega games, playing darts, etc. It's also full weird, silly side quests that are often the best part of the game. The world is small & not exactly "open" in the traditional sense, but it's vibrant & feels very realistic. In this game, the size of the world works to it's advantage. The combat is also good, but also nothing amazing.
+Incredible game with an amazing roller coaster of a story that never stops giving. A beautiful soundtrack with lovable cast of characters. Gameplay is rather simple but has a flair too it that makes you keep coming back with it's flashy heat system. Not to mention there being TWO characters both with different styles of play and storylines which seem very different at first but end up slowly linking to each other beautifully and unfold many plot twists which turn the story completely on it's head. This is THE Yakuza game to get into the series as a whole. Start here and you'll be enthralled to try the others. If you love a deep storyline with lengthy cutscenes and a deep emotional story this is the game for you. (SEGA are releasing a variety of the other games on PC with Yakuza Kiwami 2 coming this May and with Yakuza Kiwami being launched a few months ago)
+I have a few small gripes with Yakuza 0, all of which have to do with minigames. First of all, Majima’s business minigame, if doing everything for it, drags on for just a bit too long. It was a lot of fun completing its main story, but doing all of the side stuff for it became a slog where I eventually just alt tabbed for each duration of the business being open (somehow not serving any guests and enraging them with
 
 2.
 
-> Looking for news you can trust?
->
-> Subscribe to our free newsletters.
->
->
-> On the other side of the pond, a couple of weeks ago I found myself playing a minigame for the Yakuza 1 and 2 games, and it worked. Every encounter ended with an equally long story that I couldn't finish without leaving my feet on the ground, or stomping your heels as you passed them.
-It's rare that I find myself shouting "Holy Shit Jesus Yakuza!" in exasperation, but instead I'm met with enthusiastic "This is gonna be great!" "Oh my gosh, this is so gonna be amazing!" cries of joy. And yes, I do mean "yawning" as in the title is translated as "venting" the engine, but damn if it didn't have some wonderful effects on the story and gameplay.
-Related: Best Games of 2015
-Every game has a release window of 3 hours, but Yakuza 0 is so packed that it's actually opened day one. I didn't even have to start the game yet, I just waited it out. The open world is very small but it has an incredibly vibrant atmosphere with lots of different activities to do. There are also many substories to find and do. There's a completely open world, which makes it incredibly fun to do.
-Every game should have a inn w/o gacha, bar mitzvah, utility tools, handicaps, etc. In this case, Yakuza 0 is so packed that it's actually opened day one. I didn't even have to start the game yet, I just waited it out. The open world is very small but it has an incredibly vibrant atmosphere with lots of different activities to do. There are also many substories to find and do. Yakuza 0 is a semi-open world game, meaning there's not really any game-wide content like it's true 2D country (GERMANY) or world-building like discovering why the city of Kamurocho is such a popular place.
-There are also no side activities, which means you don't have to put up with random thugs cackling at you. Everyone gets a shot at a cup of tea, eat a hot meal, and get a massage. Seriously, there's tons of mini-games to get lost in, from running errands to karaoke sessions.
-Yakuza 0 is also known for being a fairly cheap game, just $20 on Steam. That being said, the price tag is quite a sight for a game this good. The price point is usually pointed out to you at a cheaping location, but actually it can fetch you some money within a week or two.
-The story is stellar, personally I enjoyed this game so far, but as always, I'm sure there's something for everyone. It has it's issues and at the start it doesn't really give you much to go on, but you quickly realize why the protagonist is doing what he is doing. He is a father figure to so many people and it's only natural that this story will help people understand why such is a good thing.
-The combat is pretty basic, you can find some basics like setup times and default health values, but it expands on that a bit by giving you tons of sub-stories and mini-games. It's more of a "get ready to play" style game than a "lean into" kind of thing, but it is very well done. I wouldn't recommend this game to anyone, it's a very difficult game to classify as "active" and "leap into new life" moments are a little weird.
-I'd like to specifically highlight the game's sound design, it's a masterpiece if you will. It's over the top and damn if vocals were any help in making it all the more awesome. The amount of side content is like a sponge and it gets deep into the darkness of the matter of localization. the story is one of frustration for many fans, if not a necessity for the developers, since you will never be introduced to the protagonist's story content. The voice acting is top notch, with karaoke, dancing and music videos by the local music icon. The bards are there to provide you with some of the best sounds in this type of game. I myself has often got this problem where the characters don't seem to speak or dance when they are in karaoke, they simply don't exist. The game doesn't seem to load when playing some of the known karaoke songs, which is a shame since you can definitely hear them singing along to your favorite songs in the background.
-I'd like to specifically highlight the game's music video, it's a masterpiece. It is a breathtakingly good looking movie, but its soundtrack is a mixed bag. While it does a great job portraying the ridiculous intensity of Japan's busiest port, you will not be dishing out a smashing $20 on the black
+> This game is not even worth the space on a hard drive.
+{Story/Characters}: Very unusual but memorable characters+ story
+[Do you like Fist of the North Star or JoJo's Bizarre Adventure? If so, you will like this.]
+{Gameplay}: Significantly different fighting styles with their own upgrade tree that you can change mid combat to fit your own playstyle. You can beat every enemy/boss with any of the fighting styles.
+[Ever play DMC? Enjoy the ability to switch styles mid-combat to do combos in that? This is similar.]
+*Kiryu's Beast mode is very weak without weapons until you upgrade the skill tree far enough. However, the damage with weapons in beast mode is so strong that only a couple of motorcycle hits to Mr.Shakedown's face is enough to beat him.  This was nerfed in the sequel (Kiwami).
+{Game Performance}: A recent patch to the game significantly improved the performance of this game on my 5-year old 500 $USD laptop(2.3 GHz 7th Gen I3 + Intel HD graphics ). I used to be able to play this with only 25 FPS at minimum settings, right now it is a consistent 30 FPS. If this computer can run on my potato, it should be able to run on your computer.
+Tips:
+> 1. The game sometimes crashes with the screen freezing whenever you bet money in underground colliseum fights. If this happens just exit the betting screen and take the loss. This way you can still eventually unlock the hidden fighting style, albeit slightly longer.
+> 2.  Mr.Shakedown is immune to all guns except the [Slime Gun] and the[ Zap Gun], you unlock these guns from the clown next to the shrine.
+> 3. Kiryu can unlock the weapon shop from a side mission. The weapon shop allows you to buy and repair any weapon you have already obtained including the [Slime Gun] and [Zap Gun].
+> 4. Kiryu can trade CP points at the shrine to get the ability to get 50% more money for defeating Mr.Shakedown. You can purposely lose to him and then win to get a lot of money for upgrade.
+-Beware when doing this, Mr. Shakedown gets stronger each time you beat him until he gets 5 bars of life (purple health bar)  and one stomp while you are on the ground one shots you even with a couple of levels put into the last hidden skill tree.
+> 5. The strongest healing item, the [Staminan Royale] only costs 12,000 and can be only bought in the drugstore.
+> 6. It took me a long time to realize this, but when you do Kiryu's Beast mode training missions, you do not have to break all the money crates, once you reached the money goal you can just finish the rest of the mannequins with regular attacks to save time.
+Great game all around. Super fun. Those who buy this game will not regret it, and come in with a fresh perspective if you can. I did and it turned out to be one of my favourite gaming experiences I had in recent memory. The minigames and side stories are just as excellently made as the main campaign, whether it is insane like helping a cabaret club, joining a pocket racing tournament complete with all the (glorious) cliches to the more down to earth (well, for a game like this anyway) like helping a band who doesn't know how to act tough, getting an adult magazine to a kid whilst sneaking from other women and helping out a Japanese restaurant by fishing. That's not to mention the story, which is a good story on its own and a great starting point for anyone (obviously one of them). While the cutscenes can get admittedly long, there are many highlights to at least have a clue on what's happening. Gameplay isn't super complex but its not too simple either. The hard difficulty is not a bad way to experience the game and I'm not that great in games (except the final part because I still suck at games lol). Also runs great on older hardware like mines, which can generally run PS3/X360 era games at least competently. Pick it up and see for yourself, what do I know
+Bought it on preorder but never really play it after prologue because it's sooooo boring, the battle is as easy as pressing two buttons
+BUT I WAS WRONG.
+After giving it another try last week, I CAN'T STOP PLAYING IT.
+The protagonist are so freaking powerful, with absurd side stories & minigames.
+You can let a chicken become a manager of your real estate business, collecting women cards for libido man, playing "Tamiya", help a high school boy to find his stolen trouser, then minute later you back inside the most chaos situations of Yakuza life in the main story.
+TL
 
 3.
 
-> Story
-The story is somewhat of a joke, as there is so much to say and do about the world of Yakuza and it's inhabitants. The main story is a fairly typical single-player game where you play as a civilian attempting to complete a name change from a corruption-tainted thug to a successful real estate magnate. The occasional sidequest is meant to go deeper into the idea of the game, its inhabitants, and the greater good, exploring the world and trying to figure it all out yourself.
-The occasional gank is just some kind of tedious, repetitive, boring story that you simply can't do any of the other games has to offer.
-Combat offers variety of all-time greats like:+ Fast & Freeze,+ Takedown,+ Kill All,+ Procedural Combat, only Takedown not for its own reasons sucks, but it provides all these great features plus the ability to do +10 damage makes it a must-have for any serious Yakuza fan.
-The price is reasonable, but you'd never know it from the sticker price. Not even close.
-The game is worth your money, every penny you save goes towards the game, and this is Yakuza 0, so get it while it is still fresh in your wallet.
-The PC port is great, there are tons of fun mini games to play, and the graphics is more than a little fun. My only complaint is that the voice acting is over the acting, which is usually impressive and polished scenes feel can be a little repetitive.
-The game, as well as generally the game, is $20 bucks, so there you have it, the sum of the money being an overabundance of wasted bucks. If this has you laughing your a** off then you might have a good chuckle about you.
-The story is excellent, brilliantly paced and the dialogues are as if you were giving it a read through. The combat is very fluid and simple to learn, but as you progress through the story you start to unlock more of a tactical mind-set, which in turn will make the combat more in line with the more aggressive and assertive the player is, making it more enjoyable to use.
-Overall, this is a great game that's worth every penny. It feels so good to be a part of as simple and simple a game as Yakuza is, at first sight. However, over time the story, the combat, the dialogue, the gameplay is just so amazing, and I can't even express how amazing it is. It's almost like nothing has happened in the game, except that something amazing has, and I'm so happy they did.
-I've not even mentioned the port, the quality of work this game has at its core is astounding. The port is quite lengthy, mostly because it wraps up smaller bugs and improvements but also to the game's soundtrack, which is surprisingly catchy. The game is quite atmospheric even though it is a game of suspenseful, atmospheric music videos shot in the city. The fighting is very atmospheric with a touch of humanity. The atmosphere is very dark with a very good flow to it that makes it easily recognisable even from light sources. The shadows around the enemies makes you want to run over them, they are all this is very easy to make light of with shadows and reflections. The camera on the other hand is usually more fleshed out and basic, but when you have more money to spend it may be more effective. The world is very colourful and has a very rich history which can be very interesting to newcomers. The graphics are great, the voice acting is top notch, it is all-round amazing, and the story is incredibly complex. The only complaint is that the game sometimes crashes with the screen freezing, this can happen if you wiil auto close the game. If this happens just exit the save game and reenter the main story as normal.
-If you're a fan of brawler games then this is the game for you. A game with tons of them, Dying Light style, and with Real Estate at the heart, it's all-important narrative. Weaves are broken, characters are disposable and caned several characters in an hour or so. Then the world was rendered in High Definition, completely removing any humanity the game could bring to the table. Then there's the forced collectible minigame, which is whoever obtained the item via captcha will do a mini-game of his or her own and take the item and place it in a chest. This is especially annoying as it prevents the player from retrieving it from a safe place, which can prevent it being tradable on the streets of Yakuza zero. Finally there's the gang wars, released as a single, intense fight which has the player's support taken into account but also pits the opposing camps against one another to come up with a winner. A beautiful scene, possibly the best in video games, and one of the best side quests in the entire series.
+> One of the best games I ever played. It was a first of the game from this series I played.
+I came to it expecting a mediocre game with fun side stories and wacky characters but it was so much more! The main plot is amazing and characters have depth, even if they are not the focus of the story (though not so much of progression, they are pretty much the same throughout).
+I wasn't too fond of the fighting (it feels a bit repetitive) but it is really worth hanging on. I think I only scraped the surface with the fun side characters and doing about half of the extras plus the main story took me about 30 hours.
+Only thing I have a gripe with is the disconnect between the gameplay and the characters. Not the silly ones where you beat 30 people and then go play slot cars or challenge some local boss in karaoke - more the parts where the protagonists are Yakuza that does not kill in cutscenes but bashing heads in the game or getting shot is no biggie.
+I loved it though. If I don't think about it too hard and don't look for the flawed way it puts gameplay and narrative together I had a great time.
+I'm not used to playing games that take more than 8h hours to beat, more than 1 to 2 hours per sitting, and this game got me to play way longer sessions than usual. The story is fantastic, and it's so cheap it's a steal. You won't regret getting this.
+Made with care. Made me care about characters and plot.  Combat system was good by the end. Minigames so varied and good that it's overwhelming. Definitely worth the money. Only 40% completion first run through the game at like 60 hours. 9/10
+This is an absolute masterpiece. It's more than just a game, it's a thrilling drama that has more twists and turns than a Shyamalan movie. I have this on PS4 (Got a PC copy thanks to humble bundle ayooo) and have dumped almost 100 hours into one save and am nowhere near getting 100%, there's side mechanics I've not even done the tutorial for let alone completed.
+This game has so much content in it it it's insane. It's a semi-open world featuring two different protagonists within two different cities. Each city has its own atmosphere, activities, locations, quests, everything. You can go from racing pocket cars to hostile takeovers of a real-estate empire. From running a hostess club to crane games. If you ever want to take a break from the main story (which, why would you? I literally speedran the last half of the game because of how engaged I was) you have a massive list of activities to do.
+Don't like fighting games? That's fine, I don't either. You'll love this game anyways. Even if you don't care for beat-em-ups you'll still find a fighting style you'll enjoy as each character has 3 very different modes. Yu'll never find another game with this much content for $20 ever again. Worst case scenario, just spend your time collecting the softcore videos/cards.
+It was really fun. My first introduction to the Yakuza series, so I have no idea how it compares to the others.
+Although it is a prequel made later in the series, and is full of foreshadowing, it has a very captivating and full narrative, that doesn't rely on you knowing anything about the other games. Maybe I am biased because I was never spoiled by knowing who can't die because they appear in chronologically later games.
+My only criticism is that the fighting system doesn't lack complexity, it has a lot of moves and options. However the game doesn't require you to make full use of said moves, even on the highest difficulty. All the challenges are self-set.
+this game is amazing if you like a wholesome japanese city adventure targeted to adults with lots of text and fun.
+the graphics are outstanding - the intro alone was worth the price, there is so much to look at. plus you can scale it to 2160p or get 144fps if you can. they also recently removed denuvo, performance is good. the english writing is very good. you follow the story or roam around in parts of the city and do side-quests. there is always something happening somewhere. the fighting is more about working with the environment and positioning, i mean it is not about learning combos or such. aaa game. two thumbs up from me.
+This game is great in multiple ways.
+In terms of narrative, the game features two completely linear storylines and executed them extremely well for the most part. The main narrative is rich in content. The writings feels natural and sophisticated. Though there are some strange bits towards the end, the story can be considered as among the very top in all video games. The Japanese voice-acting are amazing while
 
 ## Reviews starting with I love
 
 1.
 
-> I love the Yakuza franchise, I so much look forward to the sequels, IRI and Yakuza Kiwami.
-The graphics are outstanding, the voices are in Japanese with English subtitles and I would highly recommend this game to anyone.
-This game has a sub-quest that teaches you why taxation is theft. The sub-quest can be completed in about 20 minutes, if not easily completed. If you are looking for English voice acting then this is the game for you.
-Definitely the best Mahjong game I have ever played, love the mini games, the story, the battles, the characters, the whole package.
-I have only played this game for 6 hours, but that is with the 2.0 bug fixer enabled.
-REAL YAKUZA USE GAMEPAD IF YOU NEED TO GAMEPAD EASILY.
-im not a game addict, i'm not the first one to advise you to buy this game, its ★★★★ bad.
-this game is bad for ages.
-simple fact : your computer is going to be wasted lavishly waiting for you to get a gamepad.
-hit ctrl+F5 to freeze the screen for 5 turns.
-if you're looking for classic mahjong experience, this is it.
-im not that type of person, i just want you to be aware that by playing this game you are agreeing to go to a bar brawl and kill a person and consume his or her candy. its like watching a movie with subtitles where you have to eat popcorn to heighten the suspense. once you reach the end you know exactly how long it takes. its like watching a movie with subtitles where you have to eat a burrito to heighten the tension.
-next game :).
-its a brawler, not a sword fighting game, but its a fighting game with a story and a gameplay unlike any other. its like watching a movie with subtitles where you have to eat a pizza to heighten the tension.
-filler(s) :[
-filler]
-at age 50, Kazuma Kiryu is forced into becoming a father to a 5 year old boy who is bullied at school for playing hide and seek in the taunts of his "brother".
-after a string of bizarre events, his father Kazuma Kiryu and his best friend Kazuma Kiryu form a deadly partnership
-beating the crap out of each other in combat and then sharing a cabin with him andkaing around guns and explosions.
-Yakuza 0 is a semi-open world action game, not a single NPC in the game is male, and the combat is mostly male-dominated. A lot of the side activities are, "Hey, you might wanna go to karaoke and naked people are doing the doing the karaoke and the fishing are the places to go out and do grab-and-run accidents", but nothing beats the atmosphere.
-[h1][i][b]Yakuza 0[/b][/i][/h1] is a great place to start in the series, as well as a starting point for anyone who has played any of the other video games.
-The city is very simple and intuitivelyisable, with lots of mini-games you can do in-joint activities with objects (such as talking to people about a mission) that are shared between the various parties you join.
-The combat system is very well implemented, with many different styles of combat, from basic assassination to advanced full-fledged "special" style which has multiple targets on it's hands.
-[h1][i][b]Endgame Content ★★★★☆[/b][/h1] is a very competitive game, and with price points going towards upgrades and content for the cosmetic items you get, it's hard to classify them all.
-However, for those that are interested in the main story and beyond, there are extenuating circumstances under which you have to kill as many opponents as possible to complete a goal. These conditions are:
-[i]Survival of the Fittest[/i] are triggered by making certain creatures extremely large enough to attack and one-shot you, leaving you with only enough money to buy additional quests. If all goes well, you may one-shot one of the big scary guys in Yakuza 6, but he is too lazy to be a real estate manager and instead takes his real-estate hustle and runs a brothel.
-[h1][i][b]Gameplay ★★★★☆[/b][/h1] is a two-player action-adventure, where you play as a three-dimensional japanese mafia boss who needs a break from japani and make a life for himself in the world of karoke.
-[h1][i][b]Endgame Content ★★★★☆[/b][/h1] is a very competitive game, and with price points going towards upgrades and content for the cosmetic items you get, it
+> I love the side quests and the connectives. I've done *some* kiryu side quests and pretty much zero majima side-content. The biggest problem is that you don't get to choose your dialogue, instead, you have to follow really slow, boring conversations between the characters and can only jump through some of it.  Also, instead of being given a quest or task that is somewhat difficult, your task is to take a taxi somewhere or follow your friend through the streets or beat up some drunk guys.  Not at all what I had in mind.  Total disappointed.
+One of my favourite games of 2018. Great story with a lot of dramatic moments which have a lot of comedy bits between them. I can't recommend this one enough.
+Pretty clunky controls and weak story. I really wanted to like this game because of the mini games but just got really bored and annoyed with the bad controls couldn't even play this trash
+One of the best games I ever played. It was a first of the game from this series I played.
+I came to it expecting a mediocre game with fun side stories and wacky characters but it was so much more! The main plot is amazing and characters have depth, even if they are not the focus of the story (though not so much of progression, they are pretty much the same throughout).
+I wasn't too fond of the fighting (it feels a bit repetitive) but it is really worth hanging on. I think I only scraped the surface with the fun side characters and doing about half of the extras plus the main story took me about 30 hours.
+Only thing I have a gripe with is the disconnect between the gameplay and the characters. Not the silly ones where you beat 30 people and then go play slot cars or challenge some local boss in karaoke - more the parts where the protagonists are Yakuza that does not kill in cutscenes but bashing heads in the game or getting shot is no biggie.
+I loved it though. If I don't think about it too hard and don't look for the flawed way it puts gameplay and narrative together I had a great time.
+I'm not used to playing games that take more than 8h hours to beat, more than 1 to 2 hours per sitting, and this game got me to play way longer sessions than usual. The story is fantastic, and it's so cheap it's a steal. You won't regret getting this.
+Made with care. Made me care about characters and plot.  Combat system was good by the end. Minigames so varied and good that it's overwhelming. Definitely worth the money. Only 40% completion first run through the game at like 60 hours. 9/10
+This is an absolute masterpiece. It's more than just a game, it's a thrilling drama that has more twists and turns than a Shyamalan movie. I have this on PS4 (Got a PC copy thanks to humble bundle ayooo) and have dumped almost 100 hours into one save and am nowhere near getting 100%, there's side mechanics I've not even done the tutorial for let alone completed.
+This game has so much content in it it's insane. It's a semi-open world featuring two different protagonists within two different cities. Each city has its own atmosphere, activities, locations, quests, everything. You can go from racing pocket cars to hostile takeovers of a real-estate empire. From running a hostess club to crane games. If you ever want to take a break from the main story (which, why would you? I literally speedran the last half of the game because of how engaged I was) you have a massive list of activities to do.
+Don't like fighting games? That's fine, I don't either. You'll love this game anyways. Even if you don't care for beat-em-ups you'll still find a fighting style you'll enjoy as each character has 3 very different modes. Yu'll never find another game with this much content for $20 ever again. Worst case scenario, just spend your time collecting the softcore videos/cards.
+It was really fun. My first introduction to the Yakuza series, so I have no idea how it compares to the others.
+Although it is a prequel made later in the series, and is full of foreshadowing, it has a very captivating and full narrative, that doesn't rely on you knowing anything about the other games. Maybe I am biased because I was never spoiled by knowing who can't die because they appear in chronologically later games.
+My only criticism is that the fighting system doesn't lack complexity, it has a lot of moves and options. However the game doesn't require you to make full use of said moves, even on the highest difficulty. All the challenges are self-set.
+this game is amazing if you like a wholesome japanese city adventure targeted to adults with lots of text and fun.
+the graphics are outstanding -
 
 2.
 
-> I love this game.
-If I had to make a list of the greatest games of all time this would be on there alongside things like The Witcher 3, Final Fantasy 7, Bioshock etc
-All that for £14.99 as well is absolutely insane.
-[h1]Yakuza 0[/h1]
-The prequel to Sega's Japanese crime saga is finally on PC. Main Character (Kiryu) is framed for killing a civilian during a routine debt collection and must find the true killer before his family is forced to take responsibility on his behalf. While he attempts to uncover the mysteries behind the murder, he becomes entangled in a ruthless real estate war.
-A significant part of my review will be about keyboard vs gamepad experience as it's one of the most important things about console ports.
-When i received a review copy with a following note - "Playing with a controller is highly recommended." - I became a bit skeptical about this port. I have a gamepad, but i always prefer to play with a mouse+keyboard when it's possible.
-When i launched the game for a first time there was a screen with "Real Yakuza use a gamepad" inscription. I was already going to become a real yakuza and take a gamepad, but as it turned out, the game is perfectly adapted to the keyboard.
-The only uncomfortable action with keyboard was karaoke mini-game (which i failed miserably), but it's mostly about remapping controls or getting used to default ones.
-In general, my experience with keyboard was great and you shouldn't worry about getting a gamepad - you can play normally with a keyboard as well.
-I'd recommend you to use [b]Borderless[/b] instead of Fullscreen mode. The only bug i encountered - the game constantly switched to Windowed mode after minimizing when using Fullscreen mode. Changing settings to "Borderless" solved this issue.
-A few words about [b]gameplay[/b] and game itself. [b]Yakuza 0[/b] is a 3rd person action-adventure beat'em'up with a semi-open world. It's not a secret that Yakuza is a very successful game series on consoles and there's many factors behind it.
-As you can imagine, the story is great and characters are amazing, even background characters have good stories behind them. Main story/questline captures attention from the very beginning. Side quests are really good and NOT generic like it often happens in open world games. There's a lot of mini-games which are actually fun to play.
-Graphics looks good and optimization is great. Soundtrack is a blast.
-I've played about 11-12 hours by now and have completed only a 10% of the game content i believe - [b]Yakuza 0[/b] is a game for dozens of hours. I will complete this review as the game progresses, but now I can say with certainty that [b]Yakuza 0[/b] is an excellent port and a great game that worth every penny.
-[url=http://store.steampowered.com/curator/32296668-Casual-Game-Reviews/]More reviews on our Curator Page[/url]
-this is probably the most important game i've played in years.
-0 is my first yakuza game, and from what i've heard about the series, it's the product of years upon years of iterative, trial-and-error driven design by the dev team.  i'd seen a couple wacky screenshots here n there, so i bought it on sale and figured it would be beat em up with amusing side content if nothing else. little did i know that it was precisely that, but so much more than i bargained for. there is so, so much to say about yakuza 0; it is incredibly rich from a game design perspective and emotionally arousing in terms of narrative. but one thing in particular is worth mentioning here.
-you've all probably played final fantasy 6 right? final fantasy 6, much like yakuza 0, is a beautifully designed game, however, 6 is effective because this design works in order to create these memorable, standout moments. say what you will about the mediocre combat or the multiple underdeveloped characters, but tell me you dont remember the opera scene, or zozo, or that whole phantom train sequence, and so on.
-yakuza 0 follows a very similar design philosophy. it is, first and foremost, a game that wants to make the player feel something, and to be remembered for that feeling it creates.
-what feeling does y0 create? it's very very complicated and hard to describe, but it's built upon this bizarre combination of the glitzy and loud 80s japan setting, the extreme tonal whiplash between the narrative and the substories/minigames, and the negative
+> I love the side quests and the connectives. I even found out who did the linking is a gag.
+Sometimes you can skip dialogue. In Yakuza 0, the game specifically doesn't tell you how to skip dialogue in cutscene, in fact, you can't even tell if you're saying "a/k Rambo in a brawler game" or "Kiwami."
+This is so bad it's annoying. I've broken all my games in the last 5 years, from the superbly made "Majima's Storytelling" to the hilariously over-the-top "Shogi" games. What's worse, there's no end game.
+I spent a load of time doing cons for a game called "Shogi." This is a semi-open world featuring two different games. There's a lot of stuff to do around town. You can go from racing pocket cars to hostile takeovers of a real-estate empire. From running a hostess club to crane games. If you ever want to take a break from the main story (which, why would you? I literally speedran the last half of the game because of how engaged I was) you have a massive list of activities to do.
+But most importantly, you have this:
+A Phone Game.
+A Gamepad.
+9.6" (DGA) resolution LCD screen with capacitive touch controls.
+9.6" (WAV) resolution LCD screen with touch controls. Gamepad.
+6.5" (DGA) resolution LCD screen with capacitive touch controls.
+6.0" (DGA) resolution LCD screen with touch controls.
+Great game, so many content. A great cast of characters, with many cool ones. My first introduction to the Yakuza series, so I have no idea how it compares to the others.
+But it's still a great game. I will.
+This game is very optimized.
+I'm literally in the end credits now.
+[b] "The man who gets beat down isn't the loser. The guy who can't tough it out to the end, he's the one who loses." – Daisaku Kuze (Yakuza 0) [/b]
+Yakuza 0 is easily one of the best games I've ever played as well as my Game of the Year for 2018. Kiryu and Majima are both stellar protagonists, and the vast majority of the other characters are amazing as well [spoiler] (Daisaku Kuze, whose theme is one of my favorite boss themes ever, is essentially tied with Vaas from Far Cry 3 for my favorite video game villain) [/spoiler]. The story kept me hooked the entire time, and I even played through it a second time on the hardest difficulty, which is quite rare for me nowadays. The soundtrack for this game is solid throughout, and handily up there with the likes of DOOM and Halo for me. The substories are varied, hilarious, and fun [spoiler] (one of my favorites has you sneaking past the ladies in town, including the secretary of your real estate business, to buy a kid some ‘choice literature’ *wink* *wink* from some vending machine in an alley) [/spoiler], and Kiryu and Majima’s business minigames were overall satisfying to complete. Some of the other minigames are great as well, with karaoke and disco being the key highlights for me. The two playable maps, while much smaller than something you would find in a game series like Grand Theft Auto, are choked to the brim with detail and feel very much alive. Combat for both protagonists is quite fluid, and both boss and non-boss fights are enjoyable for the most part [spoiler] (Any fight with Kuze, especially the sewer fight with Kuze in its entirety, is just pure awesome) [/spoiler]. Another thing to note is how this game is one of the best when it comes to shifting between serious crime drama and absolute hilarity. One minute you’re beating the ever living **** out of yakuza goons out to kill you, and the next you’re racing your toy car against little kids [spoiler] who love making fun of the announcer for still being a virgin [/spoiler].
+I have a few small gripes with Yakuza 0, all of which have to do with minigames. First of all, Majima’s business minigame, if doing everything for it, drags on for just a bit too long. It was a lot of fun completing its main story, but doing all of the side stuff for it became a slog where I eventually just alt tabbed for each duration of the business being open (somehow not serving any guests and enraging them with my inactivity gave me several hundred more fans each time which I find hilarious). Also, the other minigames like
 
 3.
 
-> I love this game. I hope if you get into exploring the world doing side activities and doing side quests you will continue playing this game.
-I must inform you now that Yakuza 0 is the best game I've ever played in it's price tag and honestly even price at this stage is ridiculous. You get henchman mode, side quests, whole other side of life.. it's amazing how much more fun it has. the graphics are so amazing and the story is so amazing too. the voice acting is top notch and it's hard to describe. i love the game but i'm not the first one to play a game with this problem.
-this is one of the best games i've ever played in any game
-im not even the 15 year old kid with the michael jackson age lame side cuz im 18 now
-yakuza 0 is the best
-I've ever played a yakuza game
-and i'm gonna sing karaoke in a sec
-because it's the best song im ever gonna sing in a yakuza game
-im not even the 15 year old kid with the michael jackson age lame side cuz im 18 now
-You must not even get 80's disco dancing
-because next door to them
-have you heard the song "Go Fish"
-Yakuza 0 is the best
-I have not even scratched the surface of yakuza 0
-and im not the first one to like this game
-it is not for everyone
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's tastes
-It is not for everyone's looks
-It is a game about love, betrayal, death, and money
-It is a game about love, betrayal, death, and money
-It is funny, absurd, and has the feel of a joke
-It is a game about love, betrayal, death, and money
-It's so simple to get lost playing
-But when you get an icon of a city  and control the yakuza leader to end a conflict, it's like getting a ticket to a movie. You can do all that and still end up being a fan... which makes me happy that its a game its sequel wants.
-The combat system is very simple yet hard to master. There are 3 types of fighting: 2 standard combo (because the fighting styles are completely different), 6 special combo (because the fighting styles are completely different) and 64-bit fighting. In other words, the combat styles can be programmed to do exactly what is asked of them, even if it means taking their punches. The only exception is the 6-bit fighting, in which the only way to win is to use a special "awakened" computer and/or ally with a high-stakes game (like The Witcher 3). The only exception is the fighting system, which uses a 2D graphics that is too complicated to pull off in 64-bit (but that's another story).
-The fighting system is somewhat outdated, but is all-in-one for dealing with a variety of modern, 8-bit, 10-bit, and 121-bit systems. The most recent version is 00bb1b0d0, which is all-in-one for systems with modern support(Windows, Mac, Linux, Qt).
-You get access to a hostess space where you can chat with your friends and play some video games. The chat interface is somewhat outdated (I removed some mouse controls in 0.x because I forgot how to use them), but the features are all there. The best part is that you don't have to do any of the side activities in the 0.x equivalent, you can do all that stuff in one go.
-The most fun part of the game is when you can have multiple playable characters with the same style (or just look up "styles" in the Yakuza wiki). I'm a big fan of Yakuza 0 and will continue playing the game even if the main story is shelved.
-I'd like to specifically highlight the game's sound design. The game is very very good. I highly suggest picking it up, you will enjoy great sound design and the many substories and challenges the game has to offer.
-PROS
-[b]A Very Good and Easy-To-Learn Game
-[]A Very Good at Introducing New Content
-[]A Good at Good At Structure-wise
-[]Good At Being Minigames-istic
-[]Not
+> I love everything, the drama,plot,action & pure blood of the yakuza series! You still learn new things from every character even though you know the true ending if you played all of them before this one! either way I will defintally follow the yakuza games till the end and seriously a 11/10 star game so much to do! LOVE IT!<3
+This game has tons of content for such a little cost. I first played this on the PS4 and i'm glad to say it is every bit as good as it is on the PC.
+This game really makes you feel like a Yakuza.
+I would give this game 9/10 Kiryu-chans
+This game is exceptionally amazing. Just get it already. If you like funny yet dramatic story telling with amazing minigame/brawler gameplay, this is your new best friend. I was emotionally invested, laughing, and having fun every step of the way. So many hours of fun before completing, and yet half the price of something like Witcher 3. Thriving map that feels alive, more so than open world games 10 times the size. Every side quest is meticulously crafted and interesting, varying from saving someone from a modern cult and beating the shit out of the leader, to custom building your own RC car and becoming the best in the city. I spent the time to ace every challenge and do almost every side quest and it was all time well-spent. When it comes to the main story, the game (after a little bit of exposition that is restricting) you are dropped right in the action. During one of your first confrontations you are faced with a room of twenty or so goons. It opens as an in-engine cutscene, before slowly zooming out behind your character, as it dawns on you that you actually are going to fight the insane amount of people, along with many more, all at once. However fair warning there are some weird things, such as the cards you collect and some of the minigames (which I'm sure you are aware of) but I was able to generally avoid them. Causing me to lose hope for 100% the game. And the gameplay can get a little tedious unless you try new things for yourself. It does mix things up with a second character with an all different skill-set and story in a whole different town. Overall I recommend to any fans of single player story games with side quests.
+Had a bit of a rough start but it's a one hell of a ride. The story + storytelling is one of best I have seen in a game. Combat is fun, and because the upgrade system actually gives not only stats but more heat actions, it doesn't get repetitive that much.
+The only thing I hate on this game is some of the mini-games which heavily relies on luck/RNG.
+Firstly, I want to be expressly clear on this: THE GAME IS AN AMAZING AND FANTASTIC EXPERIENCE, AND I HIGHLY RECOMMEND PLAYING IT... ON PS4 OR XB1
+This is a fantastic game; I sunk 80 hours into it on the console edition, but this port has a bug that I consider to be game-breaking.. The game will randomly stutter and freeze, while the audio stutters. Usually when this happens to me, the game either crashes or remains indefinitely frozen, and I've lost hours about 4 hours of my 10 hours of game play because of this bug. And no, my computer isn't crap, I'm running an AMD Ryzen 3 with a GTX1050ti and 8GB RAM; this is a bug a lot of other players are experiencing despite having great PCs as well.
+If this bug wasn't present, I'd be singing the game's praises. it's a fantastic game with one of the most rich and engaging stories and characters ive ever seen in a game, but I just can't recommend purchasing this game while this bug is still in the game. If you don't mind saving the game every 5 minutes or crashing on you at random, go ahead and buy this game
+Best, most compelling video game story that I've seen in ages, great characters, decent combat once you unlock a style that suits you, and wacky side quests make this game a must.
+Don't trust my hours, I just started replaying this on PC (originally PS4). This game takes £15 from you for 60+ hours of content rich gameplay. Main storyline is absolute perfection, including the other games following suit with that. I never thought I'd fall in love with some of the characters in this series but here I am. With Kiwami 2 coming up soon, snag this, and sit down for a bit. Absolute gem of a game.
+I really love this game so far but I can't recommend it as the game has severe framerate issues and stutters at random parts and during fights on an i5 6600
 
 ## Reviews starting with I hate
 
 1.
 
-> I hate to sound like a big-ass fan of Yakuza, but the plot, gameplay, and overall experience of this game is so absolutely fantastic that I can honestly say that no matter what genre you are into, you must experience it. If you're looking for classic Japanese games with a deep story and worldbuilding that melt at the seams, this is the game for you.
-Top notch game, and I'm a huge Yakuza fan
-I havent been lost in the Yakuza universe, and while the world of Yakuza is relatively small compared to the rest of Tokyo, the world of Yakuza is massive and filled with such incredible characters that even casual players will be pulverised into a <censored> :</ spoiler> sleep while others will be enthralled to the gory details of the aforementioned kamurocho and sotenbori.
-The world of Yakuza is so incredibly realistic that it can be as good as ANY videogame, even Pokemon, and it's the amount of side content and minigames you have on offer that is truly astounding. The amount of work you're willing to put in to achieve each and every goal, even the trivial ones, is transcending the ridiculous. The amount of content you get to experience without even trying a single minigame, makes this game even greater than you would ever imagine. The amount of content you get to experience without even trying a single minigame, makes this game even more amazing.
-Do you play any other video games? What are your thoughts on Yakuza? Let me know in the comments!
-Recommended for:
-Disliked by:
-You might also like
-☑ Some of the subplots in this game are just plain crazy:
-☑ Minor plot holes (the majority are gone).
-☑ Significant plot locations (like the one between Llewyn Davis and Dominique Ebert).
-☑ Significant plot locations (like the one between Yakuza 2 and Kiryu Kiryu's Majima Palace ).
-☑ Significant plot locations (like the one between Kiryu and Kiryu's families).
-☑ Significant plot locations (like the one between Kiryu and Kuze's Space Center ).
-☑ Significant plot locations (like the one between Kiryu and Kuze's Outpost ).
-☐ Minor plot locations (like the one between Kiryu and Kiryu's Outpost and the Coliseum ).
-☐ Significant plot locations (like the one between Yakuza and Majima ).
-☑ Significant plot locations (like Kiryu and Kuze's Outpost ).
-☐ Minor plot locations (like the one between Kiryu and Kuze's Outpost ).
-☐ Minor plot locations (like the one between Kiryu and Kuze's Outpost ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (like the one between Kiryu and the Coliseum ).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐ Minor plot locations (limited by the Yakuza franchise).
-☐
+> I hate when people say this series is "openworld" in the sense that you are literally in this world. That is not the case in this game. The world is large and detailed; the characters are well articulated. The story is well-written. Facial expressions are constant throughout the game. Some side quests are humorous too.
+If you like Serious, Bloody and Violent Action it has all the ingredients for a great game. If you like singing Karaoke with random girls you met through a Phone Chat booth it has it all. I highly recommend this game.
+I picked up a PS4 and all the other Yakuza games because of this one. The game is very optimized (I used to pump out 60 fps back when I had an nvidia 660 without any problem), so sega is doing an amazing job bringing this series to PC.
+Highly recommend you give Yakuza 0 a go. Ive played 2 Yakuza games so far. Yakuza 0 also has a very interesting story, a diverse cast of characters with many interests, and with many substories.
+This game is great in multiple ways.
+In terms of narrative, the game features two completely linear storylines and executed them extremely well for the most part. The main narrative is rich in content. The writings feels natural and sophisticated. Though there are some strange bits towards the end, the story can be considered as among the very top in all video games. The Japanese voice-acting are amazing while the English translation are mostly well articulated. So there really isn't much to complain.
+The side quests feature mostly interesting characters with personality and motivations of their own. Talking to NPCs on the street can somewhat influence the gameplay, which makes me feel the interactions are meaningful. They also help depict the protagonists in various angles, add more life to the compact environment; and most importantly they are well written.
+The game also have ridiculously many minigames, and a lot of them have real depth to their gameplay especially running the two businesses. You can really spend a whole day in this game just play majong, shogi, pocket circuit racing, karaoke or retro arcade games. And the great thing about this is some these activities even feature they own flapping story. There are also local multiplayer minigames you can play (which I have not tried because I have no friends). As a player, I have to wonder how long did the devs spend in making this game.
+The protagonists in total have 8 fighting styles which makes the combat never quite boring. Personally I am not a big fan of the beat them up system. Nonetheless I did enjoy a lot of the fights. (Majima somewhat feels more clunky to use, or maybe I am just not playing him correctly) Though the combat feels slightly leaning towards the easy side, as your character is quite tough hence there are room for mistakes, still I think it is one of the good part of the game.
+The graphics of the game is mostly great. The main character's close-ups are really well made and realistic. However some of the pedestrians' are quite horrifying indeed. But perhaps because of this, the game is always very smooth. The optimisation is so well done that I begin to have faith on Japanese devs to properly optimise their games on PC. The cutscene quality are always great, but the characters don't look too far off during gameplay either.
+Now done with the good parts of the game, I will talk about where it falls short.
+> It.......
+> .....
+it doesn't have dogs?.......I guess...
+This game is already worth playing just for the hilarious/funky side quests and fleshed out mini games. Now integrating them into a complex story with so many interesting characters makes Yakuza 0 a must try. Highly recommended!
+Great game.
+Kiryu and Majima are great lead characters with interesting backstories and bags of charisma.
+So many weird and wacky sub stories, some of which are ridiculously funny.
+Plenty of minigames available, with karaoke, dancing and baseball being personal faves.
+Top notch game and well worth a buy at this cheap price.
+Why would you make a PC game that needs a controller because the keyboard/mouse bindings are mapped in the worst way possible?
+The story was pretty interesting for awhile, but after a certain point it's not even fun to play because the controls are so awful. Maybe I'll hook up a controller at some point, but I shouldn't have to do that.
+"REAL YAKUZA USE GAMEPAD".... because Sega is too lazy to develop any sort of real PC controls and wanted the cash grab.
+This game is not even worth the space on a hard drive.
+{Story/Characters}: Very unusual but memorable characters+ story
+[Do you like Fist of the North Star or JoJo's Bizarre Adventure? If so, you will like this.]
+{Gameplay}: Significantly different
+
 
 2.
 
-> I hate to say it, but I was probably going to inebriate for a few seconds, but I kept going.
-It took me around 39 hours to finish the story and 100 chapters in order to finish the main story and 100 side stories. I don’t fully understand why this happened, but it could be because I waited until YI: Rebirth to fully explore the world, or because I had to switch back and forth between main story and side stories in order to get the full experience.
-The city was a mess, mostly layout and usability issues were my fault, not your typical Yakuza mess. But, the combat was some of the best fun I've had in a while, and the side quests were really well done, even if only a little tongue in cheek.
-The story wasn’t as bad as some people might think, some of the dialogue was just not what it should have been, and it’s really enjoyable to read.
-Overall, this is a great game that's for sure coming to market. I hope Yakuza Kiwami 2 has a lot to offer as well!
-If you haven’t_ already played Yakuza 0 then you might be missing out on a great experience. If not, I would say that a lot of brawler-based RPG's will work too.
-The price for this game is absolutely worth it. You get access to all the DLC's, and I would say that's a lot of money for a game that only has 10 hours of content. The PC port is amazing, and I so glad that it was able to survive the rough patches that PC gamers have been begging for, for so many years.
-The PC version of this game is $20 bucks, and the console port is $20 bucks better.
-I’ve been playing Yakuza since the dawn of time, and until about the mid 80s I remember the 80s aesthetic well. It had a lot to do with the visual style and the perspective games placed on the characters. Since then I’ve had the game running on a variety of crunchy old PC systems, and not one but two of those systems are Yakuza 0.
-"REAL YAKUZA USE GAMEPAD"! This is true in every sense of the word. You get an exclusive play through at the store, and then there is the community management involved, and I will touch on that in a bit. A buy-to-hosting deal was broken between the two parties, but I believe the studio still consider this a positive step. The story is great, and it’s fun to see the side characters that are great at it, but not the main plot. There’s also missions that explore the darker side of the franchise, and it’s dark, gritty fantasy world that developers intended to inhabit.
-The translation is excellent, really making you feel like you’re actually here, rather than just being ignored. Yakuza itself can be read as many languages, but there’s also many subplots that lead you to believe that this is all about. It’s not, it’s not complicated or boring, it’s really fun and it is very well done. The voice acting is excellent, and it’s very good actually, even if it may not be the best depending on your ears.
-Iím not the first one to find this observation true, but I will be the first to admit that it is a very good game. I love the story, and I hope SEGA could bring more of them to PC with Yakuza 0.
-Yakuza 0 is a bit of a unusual game, in that many of the mechanics and mechanics are from the original Yakuza series. I mean, seriously, it is a very unusual game, in fact that it might be called something more than a video game. But it is one of those rare games that is genuinely interesting and surprising even people who have never played a game of that series.
-The game, as expected, is very story-driven and focuses on the themes of worldbuilding and world interaction very much, very. The game does a good job at focusing on the main events, but it can also be very dark and very very very fast paced. There are also times when the combat is simply too hard and the AI will rush you to the last possible second to kill you. This is particularly noticeable in the red alert phase, when you can be sure that your opponent is going to be waiting for you, while you are trying to run away with his money. It is this very very situation that give[s] the game its very own sense of urgency.
-This feeling of urgency is important in order to progress through the game, which starts with the main story and moves on to subplots that are just as important. These subplots help the story tell a strong
+> I hate to say this, but the game did not specifically address long distance gun neutralize, so why should i worry about it?  I've run into guns before, i just run over and kill that guy first... this strategy worked all game until I was on a boat and not one but two guys shot me like 20 times before i could even get to them.  If I hadn't accidentally had health stuff (i normally just kept heat) on me, it would've been game over with no warning.  This is... weak.  No reason to throw this curveball at the end.
+Combat p2:  you do not seem to have combat invulnerability unless you are in a QTE (whether it has buttons or not).  Your opponents do.  You can be punching, slicing, or even shooting them, and they'll come on forward and boop you in the nose then OOPS your ass is on the ground.  they also -excel- in super annoying cases at dodging behind you with reaction times the game will not give you then punching the shit out of your heat and probably knocking you over.
+I spent a load of time doing cons for a game i recommend. This is on purpose:  You don't need to know why it's good.  You should go find out.  I just want you to be aware that... it's going to be annoying as hell on the way there, sometimes.
+Haven't completed yet. This series surprised me and became one of my top all time games. The story is incredible. The variety of quality activities incredible. The core combat gameplay is very fun. Having multiple protagonists helps broaden both gameplay and story alot. It is a prequel game so you can safely purchase as the story of yakuza is very linear story. The world is the polar opposite of any Ubisoft open world. It is small and concise with dramatically new things hidden in every street you go down. The side quests are on par with GTA / Witcher side quests which often are as interesting as the main story if not incredible amusing and unexpected. This game is as large in terms of content as GTA / Witcher 3. Well there are no english Dubs, the quality voice acting only serves to make you feel like you are in some hidden district of tokyo.
+Just finished this gem of a game. My first Yakuza title, came here for the story and stayed for the minigames, what a nice little surprise that was... So many hours of entertainment :D
+It's one of those games that aren't the most technically polished but it makes up for it with a very solid story, impressive amount of characters with actual backgrounds and interesting back stories as well as a lot of unexpected turns that keep things fresh.
+I will definitely be playing the other games in the series after this.
+While the game is extremely fun, the sheer technical state of this game for PC is extremely insulting and for this very reason I am not recommending this game.
+Here is a list of problems that I ran into within 30 minutes:
+> - Your resolution screws up when you ALT+Tab,
+> - Controls on keyboard are horrible, some people will say that you should use a gamepad, while I say that you should optimise and design controls for the primary method of control on that platform. I used a gamepad anyway which leads me to....
+> - When I plugged in my dualshock 4 instead, the UI was telling me the wrong buttons and many controls were awkwardly reversed (for example look around was bound to up and down for sideways controls and vice versa) so I had to awkwardly rebind everything manually (of course there are no presets)
+> - Had to dig around the ini files to fix audio and resolution problems, resolution was stretched unnaturally and audio was muffled (turns out there is a bug where if you don't have the master volume set to 100% in the game it muffles the audio, oh it can also crackle and split, which you need to fix via config files)
+> - The game crashed, not once, not twice, but three times, in 30 minutes!
+> - Also had a fun bug where after coming back to the game, I loaded my save file and the game minimised, the audio kept playing but the game literally disappeared, to the point where it wasn't even in my processes in the task manager, had to restart the whole PC
+[h1]Loved this game[/h1]
+Haven´t played a game with this much charm since... well, never really.
+The main story is great. It's a tale about power, money, political drama (but in the yakuza world), ideals and survival. It could be summarized as a story about people trying to get on with their lives, and the fact that, in the end, it really is that simple, is part of this game's charm.
+But let not forget about the side quest, which more or less follow
 
 3.
 
-> I hate to use the usual embarassing circular reasons why this game should be good or bad, but instead I simply say that you should at least try it. If not then at least try something different.
-The combat is very fluid and fun and the randomness is great. I haven't even mentioned the autosaves, they're pretty tedious and time consuming
-game runs smooth through mumble and sotenbori and i love the idea of mumble and its mumble library it holds sounds like real music if you are able to listen carefully. i've run into michael gary's english department for years and they constantly updated the english language and introduced new languages so it was nice to finally meet the michael garys english cousin michael at michaelgarysnewgrounds.com
-the game is very unique yakuza and came to pc with a 1st gen card and with only 20 minutes worth of content in it.
-freakinexpert -- [b]Review/Average: [i]9/10[/i][/b]
-"This game is incredible if you like variety of games with their own mini-games, variety of difficulty steps, and tons of fun minigames". -GameFAQs
-"This game is not just another cheap racing game with fancy graphics. It's a game that will keep you hooked for life." - GameFAQs
-"This game is an absolute masterpiece and more than just a superficial game. It's a great way to introduce children to the genre." - GameFAQs
-"Vast majority of the gameplay mechanics are from 1st gen. It's a rare game that has all the optional content plus newer generations of consoles allow you to experience the franchise in full gear." - GameFAQs
-"For the price, i'm glad i have enjoyed this game." - GameFAQs
-"The plot is very intriguing and interesting, the characters are very interesting characters, and the gameplay is very similar to Yakuza 0." - GameFAQs
-"The story is very captivating and gives a very cinematic experience, despite the plot completely contradicting itself. The combat is very similar to that of a gallery mode, but it's best when you can see the main story cutscene before the main dialogue. The sound design is very similar to Yakuza sound." - GameFAQs
-"The voice acting is very good, very catchy, and very rock solid. It's hard to put it down, you can hear the majority of the dialogue in the background." - GameFAQs
-[spoiler]You can skip the main story if you are looking for story, but then you won't enjoy the substories, music videos, or character models." - GameFAQs
-[b]10/10 - Beautiful game, but not the greatest for most people
-Just wanted to say thank you to Yakuza 0 for bringing me this game, I haven't been able to take it back from them. -Takumi
-Best game for PlayStation 4
-I've ever played a game by giving it a try. I haven't gotten tired of it, I'm still playing it, with a bunch of other people's games in it, and I'm going to keep working on it.
-The plot is kinda weird, you follow Kazuma Kiryu as he goes on a quest to find a cure for a mysterious disease that has killed more people than any other city in Japan. The game is kinda weird, like playing a game with dozens of characters, but also, like, outnumbered.
-Graphics are great, music is great, voice acting is great, story is great, character design is great, it doesnt get boring, every single poly count is there for a reason.
-If I had to sum up the gameomponent of a tonic of 30/10, it'd be this:
-☐ Fantastic storywriting.
-☐ Amazingly long cutscenes.
-☐ Amazing voice acting.
-☐ Fantastic gameplay.
-☐ Fantastic story telling.
-☐ Fantastic fighting styles.
-☐ Fantastic mini-games.
-☐ Fantastic karaoke.
-☐ Fantastic fast-talking.
-☐ Fantastic karaoke.
-☐ Fantastic fighting.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic karaoke.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic fighting.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
-☐ Fantastic weight-loss.
+> I hate to say it but the game had *some* issues but its a one hell of a ride. The story + storytelling is one of best I have seen in a game. Combat is fun, and because the upgrade system actually gives not only stats but more heat actions, it doesn't get repetitive that much.
+The only thing I hate on this game is some of the mini-games which heavily relies on luck/RNG.
+Firstly, I want to be expressly clear on this: THE GAME IS AN AMAZING AND FANTASTIC EXPERIENCE, AND I HIGHLY RECOMMEND PLAYING IT... ON PS4 OR XB1
+This is a fantastic game; I sunk 80 hours into it on the console edition, but this port has a bug that I consider to be game-breaking.. The game will randomly stutter and freeze, while the audio stutters. Usually when this happens to me, the game either crashes or remains indefinitely frozen, and I've lost hours about 4 hours of my 10 hours of game play because of this bug. And no, my computer isn't crap, I'm running an AMD Ryzen 3 with a GTX1050ti and 8GB RAM; this is a bug a lot of other players are experiencing despite having great PCs as well.
+If this bug wasn't present, I'd be singing the game's praises. it's a fantastic game with one of the most rich and engaging stories and characters ive ever seen in a game, but I just can't recommend purchasing this game while this bug is still in the game. If you don't mind saving the game every 5 minutes or crashing on you at random, go ahead and buy this game
+Best, most compelling video game story that I've seen in ages, great characters, decent combat once you unlock a style that suits you, and wacky side quests make this game a must.
+Don't trust my hours, I just started replaying this on PC (originally PS4). This game takes £15 from you for 60+ hours of content rich gameplay. Main storyline is absolute perfection, including the other games following suit with that. I never thought I'd fall in love with some of the characters in this series but here I am. With Kiwami 2 coming up soon, snag this, and sit down for a bit. Absolute gem of a game.
+I really love this game so far but I can't recommend it as the game has severe framerate issues and stutters at random parts and during fights on an i5 6600k and RX 570 graphics card.
+Tried to find fixes online, nothing worked.
+At first the controls were horrific, but then I was told to use a gamepad controller and my god, everything became so much better. This game has it all. Play it and you won't be disappointed... but make sure to use a gamepad controller. Much better than a keyboard for this kind of game.
+I loved the story. Combat was a bit iffy against multiple mobs, but it was great in 1v1s. Not recommended for those that aren't fans of following stories and reading through long dialogues, you'll end up feeling disengaged if you skip through the two.
+I get to play as a Japanese guy that beats up random thugs in the craziest fashion while I get to dance, play darts, go bowling (without an annoying cousin), sing some karaoke, eat a bunch of food and get my ass drunk. Also there's this story about the Yakuza I guess
+Great game! I have only played for about 5 hours, but I'm already completly in love with it! The story is very great, and the game mechanics too. My only remark is that it's [u] not [/u] an action based game. There's no actions involved in the game, but the story is still so very great!
+A fantastic series about drama, humour, and beating people senseless.
+I picked up a PS4 and all the other Yakuza games because of this one. The game is very optimized (I used to pump out 60 fps back when I had an nvidia 660 without any problem), so sega is doing an amazing job bringing this series to PC.
+Highly recommend you give Yakuza 0 a go, at this price point you'll have more dozens of hours of fun.
+This game by far is the most interesting and fun game I've ever experienced. This game is unique in the sense that there is nothing quite like it. There of course is some issue's with the game with bug's, But nothing too game breaking for me. when this game first launched it was quite glitchy but Sega has continued updating the game and it is much more enjoyable now.
+The price for the game is quite reasonable considering all that you get with the game. Overall i am very happy with how this game has turned out. And I'm very happy they decided to port this over to
 
 ## Reviews starting with Please
 
 1.
 
-> Please not get me wrong, Sega was trying really hard to be unique but at the time it looked like they were trying to make a modern day version of Japan's favourite games.
-Yakuza 0 is a prequel to the series and a prequel to the series. You play as MY BOY Kazuma Kiryu as well as MY OTHER BOY Goro Majima during the roaring 80s, when Japan had enough money to rent two games from block buster and also get a soda and candy.
-After Kiryu is framed for a murder, he must track down who set him up and prove his innocence, while Majima struggles with his loyalty to the family and his own inner morality.
-One of the thing's Like A Dragon is famous for is its rather lengthy cut scenes, actually rivaling Metal Gear from time to time. It goes out of its way to personalize each and every character, to the point that its really easy to remember everyone's name by even the first encounter. There's also little details on the characters not present in a lot of games. Like how Kuze has three imprints on his left ear where ear rings used to be. I didn't need to know that Kuze had pierced ears at one point in his life, but he did.
-Yakuza 0 is also expert at mixing story and gameplay. The game has a clear goal in presentation, and doesn't sacrifice one for the other. Yakuza 0's story is very much a gritty crime drama, with violence, murder, intrigue, betrayal, the whole kitten caboodle, but it doesn't rely entirely on telling this story like other games would. You can skip straight to the main plot, in case you were thinking this was a less-than-ideal game (the latter could have been intended), but instead, you have the opportunity to experience the thrilling finale, "The Fangs."
-The game has a very clear and presenting theme, which means you can feel the suspense as the game moves from one ending to the next, even if you're not the main character. The present moment is really of the formless, boring kind, so you can't really use the words "beware" or "ignorance" but instead see the game as a whole, not just a single piece. The game itself is very much a work in progress, but you can see it in the final form more than once. There are also still bugs and minor adjustments, but overall, the game is more than a game; it's a masterpiece.
-[h1][b]Yakuza 0[/b][/h1]
-[h1][b]Story ★★★★★[/b][/h1]
-[table]
-[tr][td]Main Story[/td]
-[tr][td][h1]♥[/h1][/td][td]Yakuza life is no joke, and this game takes you through the perspective of two people who yearn for the lifestyle, even if its brings them misery  [/td][/tr]
-[/tr]
-[tr][td]Substory[/td]
-[tr][td][h1]♥[/h1][/td][td]Substory is a fascinating read, brilliantly juxtaposing two opposing worldviews, one centered on individual freedoms and the other centered on the economic and political reality of these ideals[/td][/tr]
-[/tr]
-[tr][td]Inn[/td]
-[tr][td][h1]♥[/h1][/td][td]Inn is a fascinating read about the negative side of freedoms and how they impact on relationships the lives of the people who are the most vulnerable, especially when it comes to children.[/td][/tr]
-[/tr]
-[tr][td]Kissing[/td]
-[tr][td][h1]♥[/h1][/td][td]Kissing is one of the game's strongest features, and is so important to the game's success that I almost don’t want to mention it here. It’s also one of the most important characters in Yakuza, since so much of what is left of them is just fun side stuff to do, and also brings with it a wealth of new abilities that make it one of the game's best experiences ever, including the ability to sing and dance to music from the rooftops, and can unlock a secret rooftop spot where you can watch classic anime series (JAV, RBY, SEGA Masterpiece) as props.
-[tr][td]♡[/td][td]Unique fighting style that twists on the humorous, yet absurd, completely unexpected twists every single time you hear a "yanki" remark, and can even pull a baseball cap off of your opponent if he's a little bit uncomfortable. He'll also lurch his way down the arc of the conversation, which makes it really easy for you to figure out why
+> P be aware that some of the side activities are somewhat humorous at times, and some of the side quests are quite the opposite, with some of the side activities being quite the opposite too.
+I will definitely be playing the other games in the series after this.
+This is a very long review. I may as well give you a thumbs up or a thumbs down. I didn't like the main story as I liked the romance with Mr.Shakedown a lot.
+If you like Serious, Bloody and Violent Action it has that. If you like singing Karaoke with random girls you met through a Phone Chat booth it has that too. Do yourself a favor and play this game.
+I feel like I underpaid for this game
+The superb and often touching story, plethora of minigames, intriguing characters (that you can't tell if you hate or love) and great music, make for an [i] almost [/i] perfect game
+I won't get into the nitty gritty as others already have. But the game outshines any flaws it has with just the story alone, everything else is just icing on the cake.
+That isn't even taking into account the goofy but often touching substories that there are around 100 of.
+This is only my second Yakuza game (played the first on PS2) and I'll be damn sure to play the rest. Both games are fantastic and I can't wait to dive into the rest.
+If you have an interest in this game, buy it. You'll get far more than $20 worth
+TLDR:
+Amazing game and I honestly was not expecting Yakuza 0 to be this good. Gripping story. Engaging action. Wonderful sounds and graphics. A small yet rich open world experience where almost every corner has something interesting in it. Growing up, I didn't encounter the Yakuza series but now that I finished Yakuza 0, I can't wait to continue this epic tale through Yakuza 1 - 6. SEGA PLEASE PORT EVERYTHING!!!!
+What I didn't like (sort of):
+> - In terms of earning money to get the high tier skills that cost 100M - 400M, I think the ONLY WAY to get them without grinding hours and hours is [spoiler]to bet everything I had in the catfight arena on the fighter with the highest yield. Everything else doesn't even come close to the monetary yield - beating up Mr. Shakedown is a far second.[/spoiler] It felt quite limiting.
+> - I'm not a fan of extra extra content just for playtime's sake as I'm more of a story guy so while some of the side activities were fun, some of them were sort of useless after a while. Like the UFO catcher prizes. And those vendo machines are scams!!!!
+> - One of the major conflicts is with Kiryu's stand in not killing his enemies - something the rest of the Yakuza have totally no problems with. The game stretches my suspension of disbelief at this when Kiryu uses guns and swords.
+> - Not necessarily something I didn't like but it would be good for people coming in to know that this is a violent story in a violent world. The story touches on topics such as torture, sex slavery, and other sorts of activities usually associated with mobsters. Like a lot of torture. So if you're looking for a light hearted adventure, this ain't it.
+What I liked:
+> + Direction is so well executed that if the game wants me to feel a certain emotion, I will.
+> + Though this game starts off slow, the pace suddenly bulldozes through the chapters. In terms of 60/30 split of story and side quests, the first few chapters will take the bulk of playtime. As for the last few chapters, the pace was so heart racing that I went through them in two evenings. What a ride.
+> + Some scenes like the sudden transition to music video in the karaoke were absolutely bizarre in the BEST way possible. I CANNOT get enough of 24 hour Cinderella and Judgment. I don't know how but they made the weird stuff that happens somehow work well with the very serious story.
+> + Speaking of story, this game had gotten me so invested in the story. Some recent AAA games can't even do that right.
+> + Facial animation is top notch. I can really feel the swagger, the distress, the hatred, and even the apathy of characters. I mean, how do you express apathy properly? But they're just so so so so good. Take that Bioware.
+I was not prepared to see how good this game is holy shit.
+This one sits up there at the top besides the big ones like Mass Effect 2, Witcher 3 etc
+Go buy it
+Going about 30 hours + mot counting afk time of about 1 or 2 hours if not a bit more. so far most side storys are some what fun. the main story
 
 2.
 
-> Please have a look at some of the models in this gallery
-[h1][b]Mini Games[/b][/h1]
-[h1][b]No Limits[/b][/h1]
-[h1][b]Projectile Legend[/b][/h1]
-[h1][b]Tokyo Theme ★★★★☆[/b][/h1]
-[h1][b]GTA V ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Theme ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Monsters[/b][/h1]
-[h1][b]Pocket Racing ★★★★☆[/b][/h1]
-[h1][b]GTA 3 Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Kiwami Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket DMC Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket Racing Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket Stadium Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Kiwami Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket DMC Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Kiwami Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket Stadium Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Monsters[/b][/h1]
-[h1][b]Pocket Racing Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket Racing Soundtrack ★★★★☆[b]√√[/b][/h1]
-[h1][b]Dragon Quest Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Pocket Stadium Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Dragon Quest Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Sleeping Dogs Soundtrack ★★★★☆[/b][/h1]
-[h1][b]Mini Games[/b][/h1]
-[h1][b]Competitive Starring Watch Tower[/b][/h1]
-[h1][b]Hosting a Brewery[/b][/h1]
-[h1][b]Bringing a Large Cockroach to a Fist Fight[/b][/h1]
-[h1][b]Customize a Character with Paint[/b][/h1]
-[h1][b]Bringing a Large Pomegranate to a Fist Fight[/b][/h1]
-[h1][b]Glow in the eye of the storm mode when you kill an enemy[/b][/h1]
-[h1][b]beware the mobs accompanying you on the runways[/b][/h1]
-[b]There is a fee to completion in this game to unlock this you first have to travel to the Western Conference East (where the majority of mini games are) and buy the game. The game will let you spend hours earning cash to unlock higher difficulty states while doing this you will also have to do battle with increasingly tough bosses.[/b]If you wish to progress through the story you will have to complete story missions which heavily depend on your opinion of the boss. Some of the story related mini games are: 1. Cabaret Club Story - A simple yet effective plot device that allows you to chat with people about the cabaret club you wish to play as. 2. Cabaret Club Battle Royale Version - A remake of the classic Cabaret Club game which is much more fun when you can switch between all the gamepad versions. It's fun to lose and gain experience for each version. 3. Cabaret Club Premium Version - A huge buff to your cash total which includes
+> P feel free to message me on pc or via e-mail if you have any interest in the series.
+Gameplay is lacking but still satisfying. Boss fights are ok, although a bit gimmicky.
+Music is fantastic.
+The game has gratuitous amounts of content, main story will last for approx 30 hours, not counting sidequests and mini-games. I'm 70+ hours in and I still have fair amounts of content to go through.
+For 20€ you're getting a lot of bang for your buck.
+When this game came out on playstation, I have been following this series, I love everything, the drama,plot,action & pure blood of the yakuza series! You still learn new things from every character even though you know the true ending if you played all of them before this one! either way I will defintally follow the yakuza games till the end and seriously a 11/10 star game so much to do! LOVE IT!<3
+This game has tons of content for such a little cost. I first played this on the PS4 and i'm glad to say it is every bit as good as it is on the PC.
+This game really makes you feel like a Yakuza.
+I would give this game 9/10 Kiryu-chans
+This game is exceptionally amazing. Just get it already. If you like funny yet dramatic story telling with amazing minigame/brawler gameplay, this is your new best friend. I was emotionally invested, laughing, and having fun every step of the way. So many hours of fun before completing, and yet half the price of something like Witcher 3. Thriving map that feels alive, more so than open world games 10 times the size. Every side quest is meticulously crafted and interesting, varying from saving someone from a modern cult and beating the shit out of the leader, to custom building your own RC car and becoming the best in the city. I spent the time to ace every challenge and do almost every side quest and it was all time well-spent. When it comes to the main story, the game (after a little bit of exposition that is restricting) you are dropped right in the action. During one of your first confrontations you are faced with a room of twenty or so goons. It opens as an in-engine cutscene, before slowly zooming out behind your character, as it dawns on you that you actually are going to fight the insane amount of people, along with many more, all at once. However fair warning there are some weird things, such as the cards you collect and some of the minigames (which I'm sure you are aware of) but I was able to generally avoid them. Causing me to lose hope for 100% the game. And the gameplay can get a little tedious unless you try new things for yourself. It does mix things up with a second character with an all different skill-set and story in a whole different town. Overall I recommend to any fans of single player story games with side quests.
+Had a bit of a rough start but it's a one hell of a ride. The story + storytelling is one of best I have seen in a game. Combat is fun, and because the upgrade system actually gives not only stats but more heat actions, it doesn't get repetitive that much.
+The only thing I hate on this game is some of the mini-games which heavily relies on luck/RNG.
+Firstly, I want to be expressly clear on this: THE GAME IS AN AMAZING AND FANTASTIC EXPERIENCE, AND I HIGHLY RECOMMEND PLAYING IT... ON PS4 OR XB1
+This is a fantastic game; I sunk 80 hours into it on the console edition, but this port has a bug that I consider to be game-breaking.. The game will randomly stutter and freeze, while the audio stutters. Usually when this happens to me, the game either crashes or remains indefinitely frozen, and I've lost hours about 4 hours of my 10 hours of game play because of this bug. And no, my computer isn't crap, I'm running an AMD Ryzen 3 with a GTX1050ti and 8GB RAM; this is a bug a lot of other players are experiencing despite having great PCs as well.
+If this bug wasn't present, I'd be singing the game's praises. it's a fantastic game with one of the most rich and engaging stories and characters ive ever seen in a game, but I just can't recommend purchasing this game while this bug is still in the game. If you don't mind saving the game every 5 minutes or crashing on you at random, go ahead and buy this game
+Best, most compelling video game story that I've seen in ages, great characters, decent combat once you unlock a style that suits you, and wacky side quests make this game a must.
+Don't trust my hours, I
 
 3.
 
-> Please get a copy. I highly suggest you to check it out. The game is very unique and will keep you coming back.
--eric
-I must inform you now that Yakuza 0 is the best game I've ever played in a row, with a game that cost me hours of my life because of it's level of complexity and I was forced to break any order in which I was told to move, because the order in which I was to move was a function of systems in which I had no interest for the move at the time.
-Yakuza 0 is also extremely complicated - I've played it more than once and, as a result, knowingly more complex than any other game in the series. The game is fully playable at 60fps, with high settings giving it a very very difficult time with very little effort put in to performance. I highly suggest you to play the game at least 2-3 times, because the speed at which you can get across complicated puzzles to the last digit of a casino register is on the whole mind boggling.
-The story of Yakuza 0 is excellent, brilliantly designed and beautifully rendered. It has a very good world to explore and a very deep storyline which runs parallel to the player. The only issue I have is that it starts creeping towards Final Fantasy 7, which is kind of awkward sometimes.
-The music for this game is absolutely fantastic. A lot of tracks are memorable and leave you begging for more. The only problem is you can't just roam around and see what's going on. I found the music to be very cheesy, industrial and quite a few tracks sounded like they were recorded voice. This is probably going to be your best game of the year, if not possibly all year, if you play it.
-[b]Pros:[/b]
-[list]
-[*]Deep storyline
-[*]Good enemies
-[*]Bad
-[*]You’re welcome to come see my work
-[*]This is a game for anyone who loves story, fun and has fun
-[*]Great soundtrack
-[*]Great characters
-[*]Beautiful game
-[*]Innocent until proven guilty
-[*]Plenty of side activities
-[*]Small business
-[*]Nice graphics
-[*]Forget about theenthusiastsgamersquare
-[*]This is a game with a soul
-[*]This is a game with a heart
-[*]Yakuza 0 is a game about
-[*]Getting a grip of
-[*]Playing as a[*]Shirtless man
-[*]Playing as a[*]Sapphire Fox
-[*]Being a[*]Businessman
-[*]Liked to compete
-[*]Love the side activities
-[/list]
-[b]Cons:[/b]
-[list]
-[*]Controls could be better
-[*]No English voice
-[*]Camera may use some improvements
-[/list]
-[url=https://store.steampowered.com/curator/7124597-Kosmos%27s-Cosmic-reviews/?appid=704030]My curator page[/url]
-For the asking price the amount of content in this game is ridiculous.
-You get an incredibly well told and acted main story, one of the best criminal dramas in videogames. Playing as two protagonists you have different sides of story for each of them, both of which are very compelling.
-Gameplay wise it starts as a basic brawler, but as you progress through the game, upgrade your skills and meet tough opponents, it gets more complex. 6 is quickly filled with 12v12s, side-quests, mini-games and much more. Every aspect of the game is fun and different, from the fighting to the transporty cabaret club events to the bizarre.
-It is this uniqueities and gameplay style which make it stand out from the crowd, that makes it so so so great. 4 is a much more compelling and well-written protagonist, who can realistically portray two people suffering under the iron grip of a ruthless foreign government. 7 is fun because you can imagine the side-effects of consuming alcohol (or any other non-alcoholic beverages) while you are on the unfortunate unfortunate person. & isosive due to the foreign body language detection.
-I did not face any kind of graphical issue upon first start, which is good for a console game. However, with the game updated so much that it now correctly depicts kareoke tracks, annoying enemies and more enemies, it became increasingly difficult to - and >sometimes annoyed - the the characters.
-With all that said, I must say that 4 is a great game. It has worked wonders in the past and I'm very glad that i bought it. I can't wait to play it.
-If I
+> P upgrade to the glorious endgame after this.  oh my god.
+Kiryu and Majima are great lead characters with interesting backstories and bags of charisma.
+So many weird and wacky sub stories, some of which are ridiculously funny.
+Plenty of minigames available, with karaoke, dancing and baseball being personal faves.
+Top notch game and well worth a buy at this cheap price.
+Why would you make a PC game that needs a controller because the keyboard/mouse bindings are mapped in the worst way possible?
+The story was pretty interesting for awhile, but after a certain point it's not even fun to play because the controls are so awful. Maybe I'll hook up a controller at some point, but I shouldn't have to do that.
+"REAL YAKUZA USE GAMEPAD".... because Sega is too lazy to develop any sort of real PC controls and wanted the cash grab.
+This game is not even worth the space on a hard drive.
+{Story/Characters}: Very unusual but memorable characters+ story
+[Do you like Fist of the North Star or JoJo's Bizarre Adventure? If so, you will like this.]
+{Gameplay}: Significantly different fighting styles with their own upgrade tree that you can change mid combat to fit your own playstyle. You can beat every enemy/boss with any of the fighting styles.
+[Ever play DMC? Enjoy the ability to switch styles mid-combat to do combos in that? This is similar.]
+*Kiryu's Beast mode is very weak without weapons until you upgrade the skill tree far enough. However, the damage with weapons in beast mode is so strong that only a couple of motorcycle hits to Mr.Shakedown's face is enough to beat him.  This was nerfed in the sequel (Kiwami).
+{Game Performance}: A recent patch to the game significantly improved the performance of this game on my 5-year old 500 $USD laptop(2.3 GHz 7th Gen I3 + Intel HD graphics ). I used to be able to play this with only 25 FPS at minimum settings, right now it is a consistent 30 FPS. If this computer can run on my potato, it should be able to run on your computer.
+Tips:
+> 1. The game sometimes crashes with the screen freezing whenever you bet money in underground colliseum fights. If this happens just exit the betting screen and take the loss. This way you can still eventually unlock the hidden fighting style, albeit slightly longer.
+> 2.  Mr.Shakedown is immune to all guns except the [Slime Gun] and the[ Zap Gun], you unlock these guns from the clown next to the shrine.
+> 3. Kiryu can unlock the weapon shop from a side mission. The weapon shop allows you to buy and repair any weapon you have already obtained including the [Slime Gun] and [Zap Gun].
+> 4. Kiryu can trade CP points at the shrine to get the ability to get 50% more money for defeating Mr.Shakedown. You can purposely lose to him and then win to get a lot of money for upgrade.
+> -Beware when doing this, Mr. Shakedown gets stronger each time you beat him until he gets 5 bars of life (purple health bar)  and one stomp while you are on the ground one shots you even with a couple of levels put into the last hidden skill tree.
+> 5. The strongest healing item, the [Staminan Royale] only costs 12,000 and can be only bought in the drugstore.
+> 6. It took me a long time to realize this, but when you do Kiryu's Beast mode training missions, you do not have to break all the money crates, once you reached the money goal you can just finish the rest of the mannequins with regular attacks to save time.
+Great game all around. Super fun. Those who buy this game will not regret it, and come in with a fresh perspective if you can. I did and it turned out to be one of my favourite gaming experiences I had in recent memory. The minigames and side stories are just as excellently made as the main campaign, whether it is insane like helping a cabaret club, joining a pocket racing tournament complete with all the (glorious) cliches to the more down to earth (well, for a game like this anyway) like helping a band who doesn't know how to act tough, getting an adult magazine to a kid whilst sneaking from other women and helping out a Japanese restaurant by fishing. That's not to mention the story, which is a good story on its own and a great starting point for anyone (obviously one of them). While the cutscenes can get admittedly long, there are many highlights to at least have a clue on what's happening. Gameplay isn't super complex but its not too simple either. The hard difficulty is not a bad way to experience
+
