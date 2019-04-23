@@ -4,6 +4,8 @@
 
 ## Reviews generated unconditionally
 
+1.
+
 > The first couple of hours of Total War: ROME OF GAMBIT's was really great, and I'm glad SotC kept picking up after the success of the original. Each game has a different take on the conflict (Yakuza 0 has a very dark and brutal storyline that takes place in the post-apocalyptic future where humanity is mowed down by an overwhelming number of zombies and you must team up with civilians to fight the gangs and criminal underworld. Meanwhile, you conduct field training and assist in other civilians' missions. I found the training to be rather routine, considering how much I go on running aplenty, but still, it left me with mixed emotions. One was "Why should I invest in a game that will sustain me through the midgame until I'm exhausted and weak, or the other "Aura Class Skills! They really makes this character immune to status ailments and prevents status ailments from taking root" feeling, which is really well written and done explanation why they're good at it, considering how weak they are. Also, as someone who has never played any Yakuza game, I hope they're continue making great Yakuza games for many years to come.
 The combat system is excellent. It's a masterpiece in itself, and moreso in the title's description than its completion rate. It's fun to play in comparison to the many plot twists, but the overall experience is more like a medal than a trophy. It's fun to winnings and faves and achievements, but also a way of life for the Workers Party and its supporters in the city. The only negative note I have is that the combat system is expensive, specifically the game repairs itself a lot each game.
 I'm couch bound from the looks of it, so prices may be low overall, but the game is very scratchy on the outside and may break after a few hours on the inside. The game is voiced and recorded music playing when you're not macking on a guitar.
@@ -39,12 +41,14 @@ Yakuza 0 is a prequel to the original Yakuza and follows the relive those early 
 Yakuza 0 is also a prequel to the original Yakuza where you are not actually is protagonist Kiryu Kiryu Kiryu Kiryu from Yakuza 1 is a member of a rival gang who is trying to steal my game from a dealer in a race war.
 Yakuza 0 follows the adventures of Kazuma Kiryu Kiryu as he tries to rebuild his life after a tragic car crash and
 
+2.
+
 > Looking for news you can trust?
-
-Subscribe to our free newsletters.
-
-
-On the other side of the pond, a couple of weeks ago I found myself playing a minigame for the Yakuza 1 and 2 games, and it worked. Every encounter ended with an equally long story that I couldn't finish without leaving my feet on the ground, or stomping your heels as you passed them.
+>
+> Subscribe to our free newsletters.
+>
+>
+> On the other side of the pond, a couple of weeks ago I found myself playing a minigame for the Yakuza 1 and 2 games, and it worked. Every encounter ended with an equally long story that I couldn't finish without leaving my feet on the ground, or stomping your heels as you passed them.
 It's rare that I find myself shouting "Holy Shit Jesus Yakuza!" in exasperation, but instead I'm met with enthusiastic "This is gonna be great!" "Oh my gosh, this is so gonna be amazing!" cries of joy. And yes, I do mean "yawning" as in the title is translated as "venting" the engine, but damn if it didn't have some wonderful effects on the story and gameplay.
 Related: Best Games of 2015
 Every game has a release window of 3 hours, but Yakuza 0 is so packed that it's actually opened day one. I didn't even have to start the game yet, I just waited it out. The open world is very small but it has an incredibly vibrant atmosphere with lots of different activities to do. There are also many substories to find and do. There's a completely open world, which makes it incredibly fun to do.
@@ -55,6 +59,8 @@ The story is stellar, personally I enjoyed this game so far, but as always, I'm 
 The combat is pretty basic, you can find some basics like setup times and default health values, but it expands on that a bit by giving you tons of sub-stories and mini-games. It's more of a "get ready to play" style game than a "lean into" kind of thing, but it is very well done. I wouldn't recommend this game to anyone, it's a very difficult game to classify as "active" and "leap into new life" moments are a little weird.
 I'd like to specifically highlight the game's sound design, it's a masterpiece if you will. It's over the top and damn if vocals were any help in making it all the more awesome. The amount of side content is like a sponge and it gets deep into the darkness of the matter of localization. the story is one of frustration for many fans, if not a necessity for the developers, since you will never be introduced to the protagonist's story content. The voice acting is top notch, with karaoke, dancing and music videos by the local music icon. The bards are there to provide you with some of the best sounds in this type of game. I myself has often got this problem where the characters don't seem to speak or dance when they are in karaoke, they simply don't exist. The game doesn't seem to load when playing some of the known karaoke songs, which is a shame since you can definitely hear them singing along to your favorite songs in the background.
 I'd like to specifically highlight the game's music video, it's a masterpiece. It is a breathtakingly good looking movie, but its soundtrack is a mixed bag. While it does a great job portraying the ridiculous intensity of Japan's busiest port, you will not be dishing out a smashing $20 on the black
+
+3.
 
 > Story
 The story is somewhat of a joke, as there is so much to say and do about the world of Yakuza and it's inhabitants. The main story is a fairly typical single-player game where you play as a civilian attempting to complete a name change from a corruption-tainted thug to a successful real estate magnate. The occasional sidequest is meant to go deeper into the idea of the game, its inhabitants, and the greater good, exploring the world and trying to figure it all out yourself.
@@ -70,6 +76,8 @@ I've not even mentioned the port, the quality of work this game has at its core 
 If you're a fan of brawler games then this is the game for you. A game with tons of them, Dying Light style, and with Real Estate at the heart, it's all-important narrative. Weaves are broken, characters are disposable and caned several characters in an hour or so. Then the world was rendered in High Definition, completely removing any humanity the game could bring to the table. Then there's the forced collectible minigame, which is whoever obtained the item via captcha will do a mini-game of his or her own and take the item and place it in a chest. This is especially annoying as it prevents the player from retrieving it from a safe place, which can prevent it being tradable on the streets of Yakuza zero. Finally there's the gang wars, released as a single, intense fight which has the player's support taken into account but also pits the opposing camps against one another to come up with a winner. A beautiful scene, possibly the best in video games, and one of the best side quests in the entire series.
 
 ## Reviews starting with I love
+
+1.
 
 > I love the Yakuza franchise, I so much look forward to the sequels, IRI and Yakuza Kiwami.
 The graphics are outstanding, the voices are in Japanese with English subtitles and I would highly recommend this game to anyone.
@@ -100,6 +108,8 @@ However, for those that are interested in the main story and beyond, there are e
 [h1][i][b]Gameplay ★★★★☆[/b][/h1] is a two-player action-adventure, where you play as a three-dimensional japanese mafia boss who needs a break from japani and make a life for himself in the world of karoke.
 [h1][i][b]Endgame Content ★★★★☆[/b][/h1] is a very competitive game, and with price points going towards upgrades and content for the cosmetic items you get, it
 
+2.
+
 > I love this game.
 If I had to make a list of the greatest games of all time this would be on there alongside things like The Witcher 3, Final Fantasy 7, Bioshock etc
 All that for £14.99 as well is absolutely insane.
@@ -121,6 +131,8 @@ this is probably the most important game i've played in years.
 you've all probably played final fantasy 6 right? final fantasy 6, much like yakuza 0, is a beautifully designed game, however, 6 is effective because this design works in order to create these memorable, standout moments. say what you will about the mediocre combat or the multiple underdeveloped characters, but tell me you dont remember the opera scene, or zozo, or that whole phantom train sequence, and so on.
 yakuza 0 follows a very similar design philosophy. it is, first and foremost, a game that wants to make the player feel something, and to be remembered for that feeling it creates.
 what feeling does y0 create? it's very very complicated and hard to describe, but it's built upon this bizarre combination of the glitzy and loud 80s japan setting, the extreme tonal whiplash between the narrative and the substories/minigames, and the negative
+
+3.
 
 > I love this game. I hope if you get into exploring the world doing side activities and doing side quests you will continue playing this game.
 I must inform you now that Yakuza 0 is the best game I've ever played in it's price tag and honestly even price at this stage is ridiculous. You get henchman mode, side quests, whole other side of life.. it's amazing how much more fun it has. the graphics are so amazing and the story is so amazing too. the voice acting is top notch and it's hard to describe. i love the game but i'm not the first one to play a game with this problem.
@@ -174,6 +186,8 @@ PROS
 
 ## Reviews starting with I hate
 
+1.
+
 > I hate to sound like a big-ass fan of Yakuza, but the plot, gameplay, and overall experience of this game is so absolutely fantastic that I can honestly say that no matter what genre you are into, you must experience it. If you're looking for classic Japanese games with a deep story and worldbuilding that melt at the seams, this is the game for you.
 Top notch game, and I'm a huge Yakuza fan
 I havent been lost in the Yakuza universe, and while the world of Yakuza is relatively small compared to the rest of Tokyo, the world of Yakuza is massive and filled with such incredible characters that even casual players will be pulverised into a <censored> :</ spoiler> sleep while others will be enthralled to the gory details of the aforementioned kamurocho and sotenbori.
@@ -223,6 +237,8 @@ You might also like
 ☐ Minor plot locations (limited by the Yakuza franchise).
 ☐
 
+2.
+
 > I hate to say it, but I was probably going to inebriate for a few seconds, but I kept going.
 It took me around 39 hours to finish the story and 100 chapters in order to finish the main story and 100 side stories. I don’t fully understand why this happened, but it could be because I waited until YI: Rebirth to fully explore the world, or because I had to switch back and forth between main story and side stories in order to get the full experience.
 The city was a mess, mostly layout and usability issues were my fault, not your typical Yakuza mess. But, the combat was some of the best fun I've had in a while, and the side quests were really well done, even if only a little tongue in cheek.
@@ -238,6 +254,8 @@ Iím not the first one to find this observation true, but I will be the first to
 Yakuza 0 is a bit of a unusual game, in that many of the mechanics and mechanics are from the original Yakuza series. I mean, seriously, it is a very unusual game, in fact that it might be called something more than a video game. But it is one of those rare games that is genuinely interesting and surprising even people who have never played a game of that series.
 The game, as expected, is very story-driven and focuses on the themes of worldbuilding and world interaction very much, very. The game does a good job at focusing on the main events, but it can also be very dark and very very very fast paced. There are also times when the combat is simply too hard and the AI will rush you to the last possible second to kill you. This is particularly noticeable in the red alert phase, when you can be sure that your opponent is going to be waiting for you, while you are trying to run away with his money. It is this very very situation that give[s] the game its very own sense of urgency.
 This feeling of urgency is important in order to progress through the game, which starts with the main story and moves on to subplots that are just as important. These subplots help the story tell a strong
+
+3.
 
 > I hate to use the usual embarassing circular reasons why this game should be good or bad, but instead I simply say that you should at least try it. If not then at least try something different.
 The combat is very fluid and fun and the randomness is great. I haven't even mentioned the autosaves, they're pretty tedious and time consuming
@@ -293,6 +311,8 @@ If I had to sum up the gameomponent of a tonic of 30/10, it'd be this:
 
 ## Reviews starting with Please
 
+1.
+
 > Please not get me wrong, Sega was trying really hard to be unique but at the time it looked like they were trying to make a modern day version of Japan's favourite games.
 Yakuza 0 is a prequel to the series and a prequel to the series. You play as MY BOY Kazuma Kiryu as well as MY OTHER BOY Goro Majima during the roaring 80s, when Japan had enough money to rent two games from block buster and also get a soda and candy.
 After Kiryu is framed for a murder, he must track down who set him up and prove his innocence, while Majima struggles with his loyalty to the family and his own inner morality.
@@ -314,6 +334,8 @@ The game has a very clear and presenting theme, which means you can feel the sus
 [tr][td]Kissing[/td]
 [tr][td][h1]♥[/h1][/td][td]Kissing is one of the game's strongest features, and is so important to the game's success that I almost don’t want to mention it here. It’s also one of the most important characters in Yakuza, since so much of what is left of them is just fun side stuff to do, and also brings with it a wealth of new abilities that make it one of the game's best experiences ever, including the ability to sing and dance to music from the rooftops, and can unlock a secret rooftop spot where you can watch classic anime series (JAV, RBY, SEGA Masterpiece) as props.
 [tr][td]♡[/td][td]Unique fighting style that twists on the humorous, yet absurd, completely unexpected twists every single time you hear a "yanki" remark, and can even pull a baseball cap off of your opponent if he's a little bit uncomfortable. He'll also lurch his way down the arc of the conversation, which makes it really easy for you to figure out why
+
+2.
 
 > Please have a look at some of the models in this gallery
 [h1][b]Mini Games[/b][/h1]
@@ -356,6 +378,8 @@ The game has a very clear and presenting theme, which means you can feel the sus
 [h1][b]Glow in the eye of the storm mode when you kill an enemy[/b][/h1]
 [h1][b]beware the mobs accompanying you on the runways[/b][/h1]
 [b]There is a fee to completion in this game to unlock this you first have to travel to the Western Conference East (where the majority of mini games are) and buy the game. The game will let you spend hours earning cash to unlock higher difficulty states while doing this you will also have to do battle with increasingly tough bosses.[/b]If you wish to progress through the story you will have to complete story missions which heavily depend on your opinion of the boss. Some of the story related mini games are: 1. Cabaret Club Story - A simple yet effective plot device that allows you to chat with people about the cabaret club you wish to play as. 2. Cabaret Club Battle Royale Version - A remake of the classic Cabaret Club game which is much more fun when you can switch between all the gamepad versions. It's fun to lose and gain experience for each version. 3. Cabaret Club Premium Version - A huge buff to your cash total which includes
+
+3.
 
 > Please get a copy. I highly suggest you to check it out. The game is very unique and will keep you coming back.
 -eric

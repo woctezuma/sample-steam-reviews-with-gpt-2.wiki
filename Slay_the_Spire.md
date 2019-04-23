@@ -4,6 +4,8 @@
 
 ## Reviews generated unconditionally
 
+1.
+
 > Updated at 12:02 a.m. ET
 If you're new to this genre: Deckbuilding roguelikes are great. You gain power as you progress up the spire by adding and removing cards from your deck, and then you use your deck to fight monsters, sometimes cycling through all the cards several times in a fight. You can try and build combo decks, once you have played a few times you'll be able to anticipate what cards you might find in shops or as monster loot in future and influence your deck in that way. The monster variety is good and the game is always a challenge.
 If you have played Dream Quest / Monster Slayers before: This game is not just a clone. It's new and different. You can have encounters where you fight multiple enemies, you can use consumable items during fights, you manage your resources differently in fights, and the monsters are fairer and have less RNG - you can see what they are going to do on their turn before they do it. I'm not even sure the monsters use a deck of cards to decide what to do. Also navigating the overworld is pretty simple, leaving you to focus on what matters.
@@ -30,6 +32,8 @@ The game is about thinking ahead and making risk-reward decisions with every car
 More features keeping the game fresh are the daily challenges, use of seeds, and the custom mode with many fun modifiers and an endless mode. So if you're frustrated with the wall you're hitting in your Ascension runs, just throw in a few challenges or stupid modifiers until you're fit for more self-punishment.
 TL;DR: A labour of love, easy to get into, challenging to master. Endless replayability that rewards thinking ahead and creative deck-building.
 [h1]I don’t even like deck
+
+2.
 
 > ☑ Random
 ☑ Very good
@@ -95,6 +99,8 @@ Would love to see a real-time, uncluttered deck-builder with all the necessary c
 Would love to see a persistent, emergent style of play (board and play), allowing for both card-based games and long-term strategies.
 Would love the cards to grow in number as a community adds new content, and new play styles.
 It's also a card collecting game (
+
+3.
 
 > Also, this game is the perfect companion to "Murk: The Design of Mummy" I had when I was a kid, and it's equally if not, more incredible than that.
 It's a completely different type of game to those titles.
@@ -173,6 +179,8 @@ This game is fast paced and challenging. It can be frustrating if you are trying
 
 ## Reviews starting with I love
 
+1.
+
 > I love this game so much that I'm going to miss it so much.
 Slay the Spire is one of those games you rarely encounter. It plays similarly to a Rogue Like in that way, a genre that I've always been fascinated by, but never got very deep into, but Slay the Spire got its hooks into me very hard. It took me quite the force of will to say "No" to another game so I could take the time to write this review. I can't wait until its over so I can try out the latest patch. Then I can start looking forward to the artwork and combatant detail, which is always a pleasure.
 The game is just excellent in its pollished form. Each character feels unique and each run feels unique. Endless hours of entertainment. But mostly, I'm impressed by the developers work ethics here.
@@ -197,6 +205,8 @@ And this isn't even out of early access yet. New stuff gets added every week. I'
 Original review:
 If you're new to this genre: Deckbuilding roguelikes are great. You gain power as you progress up the spire by adding and removing cards from your deck, and then you use your deck to fight monsters, sometimes cycling through all the cards several times in a fight. You can try and build combo decks, once you have played a few times you'll be able to anticipate
 
+2.
+
 > I love it! Would be glad to update my review if I could.
 I don't see why there's a huge hype on this game. I really don't. I'm guessing fans of deck building card games are the ones that like this game so much. I think it's really over rated.
 An example to all those stuck in Early Access.
@@ -213,6 +223,8 @@ These days though its hard to find people to play traditional card games anymore
 A few years ago I discovered physical deck building games like Dominion, Thunderstone, Race for the Galaxy and many more. I had a ton of fun playing these, but again it is hard to get a group together on a consistent basis so I turned to the PC. Several of these games have pretty good PC versions, but they are still restricted by the fact that they are based on physical games. There are often clunky mechanics that really slow things down. That's fine when playing with friends at home, but over the Internet or alone against an AI it tends to get old pretty fast.
 There have been quite a few digital card games recent years that are great, but most of them are based on card collecting and those can rival even Magic the Gathering in cost if you want to stay up to date with the best cards
 
+3.
+
 > I love the idea that the game would be more fun to play with less cards.
 The game is simple to learn, but effective, and offers many different strategies depending on the variety of cards you choose. I personally found the music and sound effect lacking impact and was a real pain to explain to those who aren't used to hearing music and sound effects.
 After 800 hours of gameplay, I am still finding new card synergies and deckbuilding possibilities. The game is also a joy to play, and can be frustrating at times if you are trying to make a particular combo and don't get the right cards or artifacts, you just end up having to improvise.
@@ -226,6 +238,8 @@ Theres some minor changes that need to be made, but those nerfs/buffs will come 
 Great game! Buy it! Play it!
 
 ## Reviews starting with I hate
+
+1.
 
 > I hate the pun. I don't think it's appropriate. But it is a well-known fact that my favourite card games are the one sincere endorsement.
 Although labeled as "early access" games, this is not a reason to wait anymore. They already provide exactly what you need. They just need to pick up where you left off. (There are already achiarcs and a hentai queen)
@@ -244,15 +258,17 @@ Pretty chill and fun game that doesnt make you rage like you played "hearthstone
 Try it, and you will like it.
 First I'd like to point out that I have never thought that I'd like a card game, I always thought they were boring and slow until I played Slay The Spire and now I am reconsidering my preferences on that genre.
 I'm sure you already read so many positive reviews about why this game in particular is so great but I want to give my thoughts as well and will keep it simple with points.
-+ I love how fast and basic the game is, it is all out there, the status effects the buffs and everything is explained easily, it takes about less than 1 hour to understand almost everything in the game but it takes a lot of time to master all the mechanics, the old "easy to understand, hard to master"  stuff going on here.
-+ Fast mode being an option in game is something I love, it makes all the animation and everything faster which made me much more motivated to start new runs if I lose.
-+ The characters are very unique on their own and each have their own mechanics and this is something I really admire, this design method was splendid.
-+ First time I looked at the artwork of this game I wasn't impressed at all I thought it looked dull but after playing it I realized it is actually perfect for this game
-+ RNG has a LOT to do with this game but also strategic planning and understanding of your surroundings is needed , I love the "mystery" Rooms which gives you choices and dialogues that ends up with you getting rewards or the opposite.
-+ With this huge amount of relics, cards and events ? I see myself getting over 100+ in this game eventually, even though its currently on early access I can feel that they spent a murderous amount of time on this and patiently waiting for full release
-+ The more you play the more cards/relics you unlock, the more experience you get and more fun you have, they are perfecting the roguelike method in this card game in a way I haven't expected at all.
+>+ I love how fast and basic the game is, it is all out there, the status effects the buffs and everything is explained easily, it takes about less than 1 hour to understand almost everything in the game but it takes a lot of time to master all the mechanics, the old "easy to understand, hard to master"  stuff going on here.
+>+ Fast mode being an option in game is something I love, it makes all the animation and everything faster which made me much more motivated to start new runs if I lose.
+>+ The characters are very unique on their own and each have their own mechanics and this is something I really admire, this design method was splendid.
+>+ First time I looked at the artwork of this game I wasn't impressed at all I thought it looked dull but after playing it I realized it is actually perfect for this game
+>+ RNG has a LOT to do with this game but also strategic planning and understanding of your surroundings is needed , I love the "mystery" Rooms which gives you choices and dialogues that ends up with you getting rewards or the opposite.
+>+ With this huge amount of relics, cards and events ? I see myself getting over 100+ in this game eventually, even though its currently on early access I can feel that they spent a murderous amount of time on this and patiently waiting for full release
+>+ The more you play the more cards/relics you unlock, the more experience you get and more fun you have, they are perfecting the roguelike method in this card game in a way I haven't expected at all.
 Overall this is one of my current favorite roguelike games and its absolutely my favorite card game "considering I haven't played much card games lol"   Neither of these things apply to this game I ♥°Appreciate It!
 I'm an old wargamer with way too many games for my health and must have picked this one up on sale at some point. It has been rated "overwhelmingly positive" for good reason, though I never would have believed it upon purchase. There is a bit of game-balancing genius in the code somewhere and you keep coming back. It's also a finished product, imo. The dev just
+
+2.
 
 > I hate this game. It's a fucking THRILL.
 I'm guessing fans of deck building card games are the ones that like this game so much. It's my favorite card game party game party game ever. Seriously.
@@ -278,6 +294,8 @@ In any case, the graphics are good, and the gameplay appealing.  The music is me
 I'd love to say it can be played in short bursts, but not unless you've exhausted the other ones I've played.  And that is a compliment, not a con.  You do battle with them, and they are kind and forgiving.  You do not need to start them all.
 I'm too tired to get real specific about why I think the game is so good.  I do not
 
+3.
+
 > I hate this game because it's so easy to lose 50%+ of your health at the first opportunity. Do you play it?[/h1]
 [/tr]
 [tr]
@@ -299,12 +317,14 @@ Pretty chill and fun game that doesnt make you rage like you played "hearthstone
 Try it, and you will like it.
 First I'd like to point out that I have never thought that I'd like a card game, I always thought they were boring and slow until I played Slay The Spire and now I am reconsidering my preferences on that genre.
 I'm sure you already read so many positive reviews about why this game in particular is so great but I want to give my thoughts as well and will keep it simple with points.
-+ I love how fast and basic the game is, it is all out there, the status effects the buffs and everything is explained easily, it takes about less than 1 hour to understand almost everything in the game but it takes a lot of time to master all the mechanics, the old "easy to understand, hard to master"  stuff going on here.
-+ Fast mode being an option in game is something I love, it makes all the animation and everything faster which made me much more motivated to start new runs if I lose.
-+ The characters are very unique on their own and each have their own mechanics and this is something I really admire, this design method was splendid.
-+ First time I looked at the artwork of this game I wasn't impressed
+>+ I love how fast and basic the game is, it is all out there, the status effects the buffs and everything is explained easily, it takes about less than 1 hour to understand almost everything in the game but it takes a lot of time to master all the mechanics, the old "easy to understand, hard to master"  stuff going on here.
+>+ Fast mode being an option in game is something I love, it makes all the animation and everything faster which made me much more motivated to start new runs if I lose.
+>+ The characters are very unique on their own and each have their own mechanics and this is something I really admire, this design method was splendid.
+>+ First time I looked at the artwork of this game I wasn't impressed
 
 ## Reviews starting with Please
+
+1.
 
 > Please, I ABSOLUTELY recommend this if you like either of those genres, 10/10 worth every penny I spent on it.
 ===[ ❤ Audience: ]===
@@ -373,6 +393,8 @@ I've been playing this game since February (so, 11-ish months?) and I absolute L
 This game is incredible! Ultra deep, tight card synergy, amazing items/relics and some of the best replayability I've ever seen in any single player game, no joke. If you are even remotely interested in this game give it a try you will not be disappointed. One of my favorites so far this year (even though it came out late 2017).
 I'm an old wargamer with way too many games for my health and must have
 
+2.
+
 > Please choose "Yes" in the dialog
 ☑ No dialog
 ☐ Dark Souls
@@ -410,6 +432,8 @@ I'm an old wargamer with way too many games for my health and must have picked t
 It's laughable with all the Steam and non-Steam games I have that I am a lousy player at nearly every one. So I admit cheating a bit on this one to avoid rage-quit. Yet it has recently been the game I look forward to playing most before retiring at night. I quit drinking years ago, but I imagine the game would be even more enjoyable with a couple of brews.
 I'm too tired to get real specific about why I think the game is so good. My apologies. It's the balancing I guess.
 Also just discovered there are mods, although so far have only been able to successfully install the base mod. Some of the others are not recognizing the .jar file, maybe cause
+
+3.
 
 > Please draw your attention to some strange snake web appearing between the pages of one of those sites. I've never heard of it, but it's happening. I'm pretty sure this is the first time I've ever needed to deal with it.
 Slay the Spire is a single-player card game done right. Rather than playing a card-game against an inferior AI where you're both using decks of cards, it plays out like a typical RPG battle where the cards are your abilities. Enemies intents (their next move) are shown during your turn, so you can properly respond to each thing the AI does. You'll know when enemies are attacking, and exactly how much damage they're about to do, allowing you to properly respond to it. You'll know when enemies are going to use a spell so you can attack without worrying about defending yourself that round. This manages to make decisions against the AI meaningful, and not just a guessing game. To use a simple example: let's say the enemy is about to deal 10 damage on their next attack. That means you'll need to accumulate 10 points worth of Block that turn to ensure you don't take damage, since ideally you'll want to finish each battle without being hurt. After securing your defenses, you're free to use offensive or utility cards.

@@ -4,6 +4,8 @@
 
 ## Reviews generated unconditionally
 
+1.
+
 > Tldr
 Great Game, well thought, well executed, with a sleek UI and plenty of variety. Fun, ha?
 Got this game for free. It's addictive.
@@ -37,6 +39,8 @@ Praise The Sun as always, Leg4cy out
 I'm mixed on this game.  Simply put, this game is a lot of fun.  It's very unique with its gameplay, but for me personally, I never had any intention of playing anything aside of vs bots.  I don't really have any competitive urge anymore.  The issue I have is that vs AI has --NO-- experience gain.  That means no free card packs for playing.  It really takes away from the sense of accomplishment and building up when you have to go to the marketplace and choose what cards you want.
 I can't wait for the revamp to the game.  Gameplay
 
+2.
+
 > I've had it for now. Game for a few days and play for as long as you need to while keeping score.
 Haven't gotten behind the paywall for constructed yet, but watching streamers I get the impression that this mode has some serious issues. I won't spend the extra money just to try it.
 I think the game has a lot of potential, but for now I must answer the question
@@ -61,6 +65,8 @@ I feel like many of the systems in the game aren't there for gameplay, they're t
 The two biggest pains points for me: Imbalance and Randomness.
 Card games do not have perfectly balanced cards, it's the nature of the beast and what ends up making draft formats funs. But Artifact is different in that it has Heroes. Unlike "bombs" you draft in, say, Magic: The Gathering, heroes are core to your strategy in the game, and keep coming back the entire game. They sway battles just by existing, sometimes in other lanes. The difference in a good hero and a bad one is GIGANTIC, to the point where having one or two key heroes in your draft can seriously carry you hard.
 Randomness is also huge in Artifact. It's built into the core game. Due to how position on units works, you have a 25% chance to attack a target to your left
+
+3.
 
 > Is this game good? We can't know for sure, but it's certainly not perfect.
 Pros:
@@ -101,6 +107,8 @@ But WOW is this game boring. Like, unbelievably, mind-numbingly boring
 
 ## Reviews starting with I love
 
+1.
+
 > I love Artifact and its lore is fantastic, the draft is really fun and free. If you're planning a grand prize, a draft, I'm sure you're well on your way to greater riches. Don't get me wrong, you probably heard lots of good stuff about this game. Valve made sure to organize a closed invite only closed beta closed tournament with all the good card professional players you all love, they surely loved this game too and weren't there only for the money. Ahm.
 Of course, you heard all the good stuff about Artifag from them and how they are happily still playing and streaming this best card game ever made, and also talking about it non-stop to their friends and their friends' mothers (and their mothers' friends' friends). You should follow them too and do it exactly as well (that is: continue playing Heartsone/Gwent/thatothergameyoulove, you don't have to think about it too much, you will do well sabotaging the competition). Valve carefully listened well to all their honest positive feedback, such game consisting of masterfully perfected core mechanics barely changed throughout the whole beta period. Even the official post-beta release is still lacking basic game functionality like chat, replays, any leaderboards or any rank system or any game history/statistics at all...
 Numbers don't lie. It is THAT good and E X C I T I N G! (now pat yourselves on the back Valve)
@@ -117,11 +125,13 @@ After 50+ hours of gameplay, here are my 2 cents:
 [h1][b]1. NO PROGRESSION [/b][/h1] - why in the world wouldn't you add a progression and gamification/level system to a game like this? You absolutely cannot level up or feel the "completition" achievement in any of the game modes...
 [h1][b]2. EVENT TICKETS [/b][/h1]- now this one is a joke. Basically, if you want to play ranked (called "expert" in Artifact and earn packs) you need an event ticket that, guess what.... Can only be BOUGHT for like a $1 (or you can farm these tickets if you have high win-rate ratio in ranked), so basically you either need to be REALLY GOOD at the game to continue playing ranked or just spent bucks TO PLAY RANKED. Bear in mind, you've already bought the game for 20$.
 also:
-- - - NO PROFILE TAB TO VIEW ANY STATS
-- - - ZERO INTERACTION WITH OPPONENT
+> - - - NO PROFILE TAB TO VIEW ANY STATS
+> - - - ZERO INTERACTION WITH OPPONENT
 Isn't this ridicolous?
 Enter the Pay2Pay era!
 Awesome production value, great mechanics, beautiful lore, but the game is built around a single purpose, to dump money
+
+2.
 
 > I love Artifact, but if Valve is going to have a competitive card game, I don't think they'll be able to sustain the continuous need of a successful CCG with their no management infrastructure and no communication. I hope the E-Sports Game comes to fruition and that's awesome.
 I loved the game when it came out, but it's no good without the communication and good fun factor.
@@ -151,6 +161,8 @@ For those wondering, I had a beta key, which translated into a free copy of the 
 *Updated the review to try to reflect the game release.*
 What follows is my own opinion. I cannot speak for everyone, and believe everyone is entitled to their own opinion. If you have the spare cash and curious about the game, go ahead and buy it and make your own judgment.
 I've dabbled in a few card games in the past few years (now that they're popular), and by no means an expert. I've played MTG, Hearthstone, Elder Scrolls: Legends and a few others here and there, including some table tops with some personal friends. I will try not to compare Artifact too much to
+
+3.
 
 > I love Artifact, but i don't think I would buy it if I could," wrote one critic.
 Valve has revealed a few details about the game that may change, but for now I'd avoid unless you really want to sink your teeth into the gameplay itself.
@@ -183,8 +195,10 @@ Having said
 
 ## Reviews starting with I hate
 
+1.
+
 > I hate Artifact and have spent more than dozens of Expert mode tickets. I also play Dota, so I gave it a shot. Boring.
-4. Valve's silence.
+> 4. Valve's silence.
 I've enjoyed the game aplenty, and if you're still reading this by now, you're in luck. The game is alive with lore and insight is beyond me. Breath of the Wild is a great game, but Valve is silent as hell. I'm done.
 I'm not happy to write this review, the game is good and well made, every cards has his lore and voice acting, the three boards mechanics is not so complicated and you can master it after a couple of hours (the time you need to practice with the most common cards).
 What is wrong with this game is the microtransaction system, if you want to build your deck you need to pay, there is no trading with friends or other people but right now the cards are very cheap on the market (because the game is dead), but let me say that if you want to play for fun with pre-build decks you can for free.
@@ -204,6 +218,8 @@ Having said all that, the visual and audio design are fantastic, with a sleek me
 My favorite card game I have ever played. Sadly, I cannot give it a positive review in its current state. Microtransactions, P2W, (However I will say it is the cheapest card game in terms of purchasing a full collection) lack of updates/commucation from Valve, and lack of playerbase=unfair ranked MM.
 Until a roadmap is released, or the game is overhauled and updated completely with cosmetics, daily quests, and a revamped ladder system, this review will remain negative.
 Much more than just a bad game: this is definitive proof that Valve's corporate culture and flat hierarchy
+
+2.
 
 > I hate Artifact, it's garbage. It should be free to play.
 I also want to mention that it's theoretically possible to increase your collection without spending more money. By winning 4 games in a draft you get your ticket back and a card pack. And this possibility is what made me ultimately buy the game.
@@ -225,6 +241,8 @@ There are very few times playing the game where random chance plays a small enou
 Sometimes all you needed to win a lost game was 1 card the whole game, a tp scroll to change a heroes lane after getting it deployed in a bad matchup for example, but the shop does not have a standard set of items, so you're out of luck. While winning, games feel very straightforward - you draw the right cards once or twice, and the game ends, in spite of losing your heroes over and over, or many misplays along the way. There is no clear path to victory without a good measure of luck, which makes a lot of your wins feel hollow and almost out of your hands.
 Having said all that, the visual and audio design are fantastic, with a sleek menu system in the style of Dota, and an incredible amount of voiced lines for each card. There is clear effort and care taken with every part of the game, which only makes me more disappointed at how much of a near miss this game was. I do not see a way for this game to see a meaningful revival in playerbase outside of
 
+3.
+
 > I hate Artifact, it's a must buy for all card players!
 As much as I like Artifact, i dont recommend it for two reasons.First of all, the cards are so cheap. You can get 5 packs for just 1 ticket. I am sure many card players will say the same about deckbuilding games. Why? Because of the prices. You need 5 cards for the game, 2 more for a tp screen, 1 more for a screenshot, and 1 more for a dota screen. Get 'em while they also charge scratch $39 for those, and a couple of packs to get going.Oh wait, I was just thinking about how much fun that would be. Ahm.
 You need around 10 minutes (depending on how long I play) to practice with the cards, before the match starts. You can play for 15 minutes, before the match finishes.
@@ -243,6 +261,8 @@ However, engaging gameplay aside, Artifact does have one big problem at the mome
 It's understandable that the game's essentially in early days and the game itself works beautifully, but there's just not a lot to do at the moment that earns you any kind of progression. Arguably, playing the game itself and getting more skillful at it is meaningful progression, but, let's face it, the gamers of today (myself included) want something visible to show for their time. Even an account level experience bar like in Dota
 
 ## Reviews starting with Please
+
+1.
 
 > Please, Valve, do not release game with all of the evidence to back it up.
 The game is dead and Valve killed it.
@@ -278,7 +298,9 @@ I've dabbled in a few card games in the past few years (now that they're popular
 Without further ado...
 Artifact brings its own spin on the electronic card game genre. It pulls from other card games like the colours + varying playstyles from MTG and the lanes function from Elder Scrolls: Legends, all the while implementing core concepts from Dota like lanes, item purchasing, heroes, creeps and abilities.
 Pros:
-+ Visuals are really nice. If you like the visual style
+> + Visuals are really nice. If you like the visual style
+
+2.
 
 > Please, Valve, do not!
 [*]Do you want a particular card? Go to the community market, and pay.
@@ -304,10 +326,12 @@ I've dabbled in a few card games in the past few years (now that they're popular
 Without further ado...
 Artifact brings its own spin on the electronic card game genre. It pulls from other card games like the colours + varying playstyles from MTG and the lanes function from Elder Scrolls: Legends, all the while implementing core concepts from Dota like lanes, item purchasing, heroes, creeps and abilities.
 Pros:
-+ Visuals are really nice. If you like the visual style from Dota, you'll feel right at home.
-+ Unique card mechanics you don't see in other card games (like Cleave), while implementing traditional mechanics like deathtouch (insta-kill) and trample (additional damage to lifepoints).
-+ Win condition in the game is pretty cool. Destroy two of three towers in different lanes or Destroy the tower + Core in one lane.
-+ Deckbuilding is nice. Minimum of 40 cards (no limit) and 9 items. The two are distinct from one another one
+>+ Visuals are really nice. If you like the visual style from Dota, you'll feel right at home.
+>+ Unique card mechanics you don't see in other card games (like Cleave), while implementing traditional mechanics like deathtouch (insta-kill) and trample (additional damage to lifepoints).
+>+ Win condition in the game is pretty cool. Destroy two of three towers in different lanes or Destroy the tower + Core in one lane.
+>+ Deckbuilding is nice. Minimum of 40 cards (no limit) and 9 items. The two are distinct from one another one
+
+3.
 
 > Please, Valve, do not release game with all the information about average players and do not allow players to win tickets without paying money.
 The game is not free to play, it is kindred to a dota shop in that you can buy and sell cards, and have good cards in common (Creep & Hero placement, Trading Card Game, all have nice features).
@@ -319,10 +343,10 @@ Problem 3.1: There is no leaderboard or ladder ranking system for competition an
 Solution: institute a fresh style of play that rewards with rewards like beer and wine.
 Problem 3.2: There is no visible progression system for achievements, no virtual one to measure progress, no hidden rank system, not even player rankings.
 Solution: institute a fresh style of play that rewards with experience, not just points.
-4. The Game:
-5. Unofficial App: Hearthstone
-6. Rigor Mortis:
-7. Many thanks to everyone who played, and gave feedback, about 5 months after launch.
+>4. The Game:
+>5. Unofficial App: Hearthstone
+>6. Rigor Mortis:
+>7. Many thanks to everyone who played, and gave feedback, about 5 months after launch.
 As always, we appreciate your patience and understanding.
 As always, the developers of this game have released 4 under the last 2 weeks.
 The game was very close in nature, with all the good cards being perfectly fine. There are some cards that got lost in the shuffle, and even magic ones that need to be changed. As great as it feels pulling off some creative creative things, there are some very deep flaws in the overall design.
