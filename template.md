@@ -4,45 +4,33 @@
 
 ## Reviews generated unconditionally
 
-```
-```
+> 
 
-```
-```
+> 
 
-```
-```
+> 
 
 ## Reviews starting with I love
 
-```
-```
+> 
 
-```
-```
+> 
 
-```
-```
+> 
 
 ## Reviews starting with I hate
 
-```
-```
+> 
 
-```
-```
+> 
 
-```
-```
+> 
 
 ## Reviews starting with Please
 
-```
-```
+> 
 
-```
-```
+> 
 
-```
-```
+> 
 
