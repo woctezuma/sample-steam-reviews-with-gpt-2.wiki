@@ -519,9 +519,9 @@ If you are a fan of history, this is an amazing game. If you are not a fan of hi
 > This game has near infinite replay value. I have played ever since I bought it just a few months ago. It is a very unique experience. If you wait for a sale or buy it on a deal, you will get a very unique experience.
 It's a very, very fun game. The game is very difficult to learn, but once you do you get immersed in the game. You will feel like a medieval king.
 I have played this game for several hours now. It's a very complicated game, but the learning curve is quite well placed. The only drawback is the cost of the DLCs. The DLCs have been released to add a whole new dimension of gameplay to the game.
-- If you are a game of thrones fan, you will love this game.
-- If you are a history nerd, you will love this game.
-- If you are a strategic person, you will love this game.
+> - If you are a game of thrones fan, you will love this game.
+> - If you are a history nerd, you will love this game.
+> - If you are a strategic person, you will love this game.
 With dlc you can play as any historic figure in Europe, North Africa, the Middle East, the Mediterranean or India, and have your dynasty prosper and prosper.
 The game is very time consuming, but you will still have fun. The DLCs add a lot of qualities to the game, and you can play as different religions, cultures or even just as a lowly count.
 The DLCs are very expensive, but they add to the game, and you will not regret buying it.
