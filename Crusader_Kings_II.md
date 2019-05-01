@@ -467,7 +467,7 @@ You can play as a King.
 You can play as a King.
 You can play
 
-## Reviews starting with Please
+## Reviews starting with This game has near infinite replay value
 
 1.
 
