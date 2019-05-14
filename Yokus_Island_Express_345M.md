@@ -6,7 +6,7 @@
 
 1.
 
-> <!--endoftext|>
+>
 <|startoftext|>Yoku's Island Express is a cute Open world exploration game that has an interesting restriction to movement. The game world is quite large and there are a lot of moving parts. The game world is very easy on the eyes and gameplay is not too challenging. The game feels pretty balanced for its price.
 The skill of the game is not too shabby either. The game offers a lot of different challenges and as I said before exploration is fun. The side quests are decent and I wish there was more content in them.
 Overall I think it's a pretty fun game and I would recommend it to anyone that likes to have more than one thing to do at a time.
