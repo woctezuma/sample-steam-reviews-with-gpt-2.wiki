@@ -27,6 +27,7 @@ Results obtained after 1000 steps with the 345M model:
 -   [Dungeon_Defenders](Dungeon_Defenders_345M)
 -   [Escape_Goat_2](Escape_Goat_2_345M)
 -   [ETHEREAL](ETHEREAL_345M)
+-   [Frog Fractions: Game of the Decade Edition](Frog_Fractions_345M)
 -   [Gremlins_Inc](Gremlins_Inc_345M)
 -   [Hollow_Knight](Hollow_Knight_345M)
 -   [Into_the_Breach](Into_the_Breach_345Mb)
